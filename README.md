@@ -22,3 +22,5 @@ taught the humans-first page. The library part of it (`wyfsb/library/build.py`) 
 
 `look.css` is the one look for every Demismatch site (colours, typefaces, text sizes, the top bar, the Cor banner,
 the foot). It is a copy. Change the master, never this copy.
+
+`new/` (1 Dec 2026) the narrated version of the home page, for Maarten to look at before it replaces `index.html`: an intro and eight chapters of text that talk the reader through the drawings, built from the live page by `build_new.py` in the chat's work folder (record: Claude project doc `claude/wyfsb-narration-draft-2026-12-01.md`). `noindex,nofollow`, not linked from anywhere.
