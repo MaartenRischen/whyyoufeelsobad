@@ -3,7 +3,9 @@
 The personal way in to Demismatch. Plain static files, served from the repo root (GitHub Pages, branch main).
 The domain is set in `CNAME`.
 
-Since 24 Nov 2026 the home page is the humans-first page (Maarten: "Put this online"):
+Since 1 Dec 2026 the home page is the narrated page (Maarten, 15:09: "make this the main whyyoufeelsobad page"): an intro and eight chapters of text built from his own lines, with the loops, fact cards and term labels placed as proof, seven loops taken from `library/`, and the feelings poster near the end. It was built by Claude project doc `claude/builders/wyfsb-new-build.py` from the humans-first home page as it stood at commit cf5e464 (that page is in git history); the text record is project doc `claude/wyfsb-narration-draft-2026-12-01.md`. It was previewed at `new/`, which now forwards here. WARNING: the humans-first builder described below no longer makes the home page; running it would put the old page back.
+
+Before that, from 24 Nov 2026, the home page was the humans-first page (Maarten: "Put this online"):
 
 - `index.html`, `first.css`, `first.js` the home page. Written by `build_humans_first.py` together with
   `wyfsb_literal.py` (Claude project docs `claude/builders/wyfsb-humans-first-build.py` and
@@ -22,5 +24,3 @@ taught the humans-first page. The library part of it (`wyfsb/library/build.py`) 
 
 `look.css` is the one look for every Demismatch site (colours, typefaces, text sizes, the top bar, the Cor banner,
 the foot). It is a copy. Change the master, never this copy.
-
-`new/` (1 Dec 2026) the narrated version of the home page, for Maarten to look at before it replaces `index.html`: an intro and eight chapters of text that talk the reader through the drawings, built from the live page by `build_new.py` in the chat's work folder (record: Claude project doc `claude/wyfsb-narration-draft-2026-12-01.md`). `noindex,nofollow`, not linked from anywhere.
