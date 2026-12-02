@@ -1151,7 +1151,7 @@
    "name": "Human",
    "world": "A day in a camp",
    "chip": "A day now",
-   "caption": "In a camp a day brings several needs, and each gets its answer the same day. Now it wakes alone, nobody needs it at work, and in the evening the phone helps for a second. Nothing got an answer. The next day is the same. After enough of them, it stops trying. Giving up is what a mammal does by default, until it learns that trying works.",
+   "caption": "In a camp a day brings several needs, and each gets its answer the same day. Now it wakes alone, works for strangers, and in the evening the phone helps for a second. Nothing got an answer. The next day is the same. After enough of them, it stops trying. Giving up is what a mammal does by default, until it learns that trying works.",
    "quote": "“What's the point?”",
    "readout": {
     "need": "several",
@@ -5549,6 +5549,551 @@
     ]
    },
    "svg": "<svg viewBox=\"0 0 350 150\" role=\"img\" aria-label=\"Human\"><g class=\"v g0 b1 b2 b5 b6 b7 r fd fb7\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-bad)\" class=\"gc bad\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-bad)\" class=\"gp bad\"/></g><g class=\"v g0 b3\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-good)\" class=\"gc good\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-good)\" class=\"gp good\"/></g><g class=\"fl fb7\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-good)\" class=\"gc good\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-good)\" class=\"gp good\"/></g><use href=\"#human\" x=\"41\" y=\"38.2\" width=\"30\" height=\"73.6\"/><g class=\"v b0 b1 b2 b3\"><use href=\"#human\" x=\"256\" y=\"40.7\" width=\"28\" height=\"68.7\"/><use href=\"#human\" x=\"286\" y=\"40.7\" width=\"28\" height=\"68.7\"/><use href=\"#child\" x=\"317.2\" y=\"62.3\" width=\"19.5\" height=\"45.4\"/></g><g class=\"v b4 b5 b6 b7 r\"><use href=\"#humano\" x=\"255.5\" y=\"41.9\" width=\"27\" height=\"66.2\"/><use href=\"#humano\" x=\"285.5\" y=\"41.9\" width=\"27\" height=\"66.2\"/><use href=\"#humano\" x=\"315.5\" y=\"41.9\" width=\"27\" height=\"66.2\"/></g><path d=\"M104 52Q176 0 244 46\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b2 b3\" style=\"transition-duration:.28s,.6s\"/><path d=\"M250 51 L237.7 48.5 L245.4 39.3 Z\" fill=\"var(--ink)\" class=\"v b2 b3\" style=\"--dl:.5s\"/><path d=\"M248 100Q176 150 110 104\" fill=\"none\" stroke=\"var(--good)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b3\" style=\"--dl:.25s;transition-duration:.28s,.6s\"/><path d=\"M104 99 L116.3 101.5 L108.6 110.7 Z\" fill=\"var(--good)\" class=\"v b3\" style=\"--dl:.75s\"/><path d=\"M104 52Q176 0 244 46\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b6 b7 r\" style=\"transition-duration:.28s,.6s\"/><path d=\"M250 51 L237.7 48.5 L245.4 39.3 Z\" fill=\"var(--ink)\" class=\"v b6 b7 r\" style=\"--dl:.5s\"/><path d=\"M248 100Q176 150 110 104\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"3.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"v b7 r\" style=\"--dl:.3s\" stroke-dasharray=\"5 8\"/><path d=\"M104 99 L116.3 101.5 L108.6 110.7 Z\" fill=\"var(--bg)\" stroke=\"var(--ink)\" stroke-width=\"2.4\" stroke-linejoin=\"round\" class=\"v b7 r\" style=\"--dl:.5s\"/></svg>"
+  },
+  {
+   "key": "back-people",
+   "sources": [],
+   "complaint": "I'm lonely.",
+   "feeling": "loneliness",
+   "setting": "a flat",
+   "need": [
+    "EEA-SOC-03",
+    "EEA-SOC-20"
+   ],
+   "kind": "the way back",
+   "name": "Human",
+   "world": "Alone",
+   "chip": "With its people again",
+   "caption": "A human alone reaches out, and nothing comes back, so the feeling keeps going. Nothing is wrong with the human. Bring its people back and it reaches out the same way. This time they answer, and the feeling stops.",
+   "quote": "“I'm lonely.”",
+   "readout": {
+    "need": "its people",
+    "state": [
+     "lonely",
+     "lonely",
+     "lonely",
+     "lonely",
+     "lonely",
+     "at ease",
+     "at ease"
+    ],
+    "signal": [
+     "firing",
+     "firing",
+     "firing",
+     "firing",
+     "firing",
+     "resolved",
+     "resolved"
+    ],
+    "answer": [
+     "not yet",
+     "none",
+     "none",
+     "not yet",
+     "not yet",
+     "its people",
+     "its people"
+    ]
+   },
+   "steps": 7,
+   "beats": [
+    1.0,
+    0.9,
+    1.6,
+    0.8,
+    0.9,
+    0.9,
+    2.0
+   ],
+   "scene": {
+    "glow": "bad bad bad - bad good good",
+    "rest": "good",
+    "parts": [
+     [
+      "people",
+      "unfade4"
+     ],
+     [
+      "wall",
+      "0-3"
+     ],
+     [
+      "act:wall",
+      "1-3"
+     ],
+     [
+      "none:wall",
+      "2-3"
+     ],
+     [
+      "act",
+      "5-7r"
+     ],
+     [
+      "answer",
+      "6-7r"
+     ]
+    ]
+   },
+   "svg": "<svg viewBox=\"0 0 350 150\" role=\"img\" aria-label=\"Human\"><g class=\"v g0 b1 b2 b3 b5\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-bad)\" class=\"gc bad\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-bad)\" class=\"gp bad\"/></g><g class=\"v g0 b6 b7 r\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-good)\" class=\"gc good\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-good)\" class=\"gp good\"/></g><use href=\"#human\" x=\"41\" y=\"38.2\" width=\"30\" height=\"73.6\"/><g class=\"o\" style=\"--o0:.17;--o1:.17;--o2:.17;--o3:.17;--o4:1;--o5:1;--o6:1;--o7:1;--or:1\"><use href=\"#human\" x=\"256\" y=\"40.7\" width=\"28\" height=\"68.7\"/><use href=\"#human\" x=\"286\" y=\"40.7\" width=\"28\" height=\"68.7\"/><use href=\"#child\" x=\"317.2\" y=\"62.3\" width=\"19.5\" height=\"45.4\"/></g><g class=\"v b0 b1 b2 b3\"><line x1=\"210\" y1=\"6\" x2=\"210\" y2=\"144\" stroke=\"var(--ink)\" stroke-width=\"5\" stroke-linecap=\"round\"/></g><path d=\"M104 52Q160 8 201 38\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b1 b2 b3\" style=\"transition-duration:.28s,.6s\"/><path d=\"M207.4 42.6 L195 41 L202 31.3 Z\" fill=\"var(--ink)\" class=\"v b1 b2 b3\" style=\"--dl:.5s\"/><g class=\"v b2 b3\"><path d=\"M204 110Q160 144 104 100\" fill=\"none\" stroke=\"var(--rule)\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"1 9\"/></g><path d=\"M104 52Q176 0 244 46\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b5 b6 b7 r\" style=\"transition-duration:.28s,.6s\"/><path d=\"M250 51 L237.7 48.5 L245.4 39.3 Z\" fill=\"var(--ink)\" class=\"v b5 b6 b7 r\" style=\"--dl:.5s\"/><path d=\"M248 100Q176 150 110 104\" fill=\"none\" stroke=\"var(--good)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b6 b7 r\" style=\"--dl:.25s;transition-duration:.28s,.6s\"/><path d=\"M104 99 L116.3 101.5 L108.6 110.7 Z\" fill=\"var(--good)\" class=\"v b6 b7 r\" style=\"--dl:.75s\"/></svg>"
+  },
+  {
+   "key": "back-swap",
+   "sources": [],
+   "complaint": "I don't know my neighbours.",
+   "feeling": "loneliness",
+   "setting": "an apartment block",
+   "need": [
+    "EEA-SOC-03",
+    "EEA-SOC-20"
+   ],
+   "kind": "the way back",
+   "name": "Human",
+   "world": "Behind its own door",
+   "chip": "Swapping with the neighbours",
+   "caption": "The neighbours are right there, each behind a door, and nobody needs anybody. Then one borrows a drill, another minds a child, a third cooks too much and brings it over. Owing each other turns neighbours into people who would notice if you were gone.",
+   "quote": "“I don't know my neighbours.”",
+   "readout": {
+    "need": "people to give and take with",
+    "state": [
+     "lonely",
+     "lonely",
+     "lonely",
+     "lonely",
+     "lonely",
+     "at ease",
+     "at ease"
+    ],
+    "signal": [
+     "firing",
+     "firing",
+     "firing",
+     "firing",
+     "firing",
+     "resolved",
+     "resolved"
+    ],
+    "answer": [
+     "not yet",
+     "none",
+     "none",
+     "not yet",
+     "not yet",
+     "a borrowed drill",
+     "a borrowed drill"
+    ]
+   },
+   "steps": 7,
+   "beats": [
+    1.0,
+    0.9,
+    1.6,
+    0.8,
+    0.9,
+    0.9,
+    2.0
+   ],
+   "scene": {
+    "glow": "bad bad bad - bad good good",
+    "rest": "good",
+    "parts": [
+     [
+      "people",
+      "always"
+     ],
+     [
+      "boxes",
+      "0-3"
+     ],
+     [
+      "act",
+      "1-3"
+     ],
+     [
+      "none",
+      "2-3"
+     ],
+     [
+      "act",
+      "5-7r"
+     ],
+     [
+      "answer",
+      "6-7r"
+     ]
+    ]
+   },
+   "svg": "<svg viewBox=\"0 0 350 150\" role=\"img\" aria-label=\"Human\"><g class=\"v g0 b1 b2 b3 b5\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-bad)\" class=\"gc bad\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-bad)\" class=\"gp bad\"/></g><g class=\"v g0 b6 b7 r\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-good)\" class=\"gc good\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-good)\" class=\"gp good\"/></g><use href=\"#human\" x=\"41\" y=\"38.2\" width=\"30\" height=\"73.6\"/><use href=\"#human\" x=\"256\" y=\"40.7\" width=\"28\" height=\"68.7\"/><use href=\"#human\" x=\"286\" y=\"40.7\" width=\"28\" height=\"68.7\"/><use href=\"#child\" x=\"317.2\" y=\"62.3\" width=\"19.5\" height=\"45.4\"/><g class=\"v b0 b1 b2 b3\"><rect x=\"254\" y=\"28\" width=\"92\" height=\"96\" rx=\"0\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"3.2\"/><line x1=\"285\" y1=\"28\" x2=\"285\" y2=\"124\" stroke=\"var(--ink)\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"315\" y1=\"28\" x2=\"315\" y2=\"124\" stroke=\"var(--ink)\" stroke-width=\"3.2\" stroke-linecap=\"round\"/></g><path d=\"M104 52Q176 0 244 46\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b1 b2 b3\" style=\"transition-duration:.28s,.6s\"/><path d=\"M250 51 L237.7 48.5 L245.4 39.3 Z\" fill=\"var(--ink)\" class=\"v b1 b2 b3\" style=\"--dl:.5s\"/><g class=\"v b2 b3\"><path d=\"M248 100Q176 150 110 104\" fill=\"none\" stroke=\"var(--rule)\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"1 9\"/></g><path d=\"M104 52Q176 0 244 46\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b5 b6 b7 r\" style=\"transition-duration:.28s,.6s\"/><path d=\"M250 51 L237.7 48.5 L245.4 39.3 Z\" fill=\"var(--ink)\" class=\"v b5 b6 b7 r\" style=\"--dl:.5s\"/><path d=\"M248 100Q176 150 110 104\" fill=\"none\" stroke=\"var(--good)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b6 b7 r\" style=\"--dl:.25s;transition-duration:.28s,.6s\"/><path d=\"M104 99 L116.3 101.5 L108.6 110.7 Z\" fill=\"var(--good)\" class=\"v b6 b7 r\" style=\"--dl:.75s\"/></svg>"
+  },
+  {
+   "key": "back-evening",
+   "sources": [],
+   "complaint": "My evenings are empty.",
+   "feeling": "emptiness",
+   "setting": "a sofa",
+   "need": [
+    "EEA-INFO-02",
+    "EEA-SOC-03"
+   ],
+   "kind": "the way back",
+   "name": "Human",
+   "world": "An evening with a screen",
+   "chip": "An evening with its people",
+   "caption": "In the evening it wants company and stories, so it puts a series on. The people on the screen talk to each other, never to it. Then the same few friends come over on a fixed night. They talk, eat and play until someone goes to bed.",
+   "quote": "“My evenings are empty.”",
+   "readout": {
+    "need": "company",
+    "state": [
+     "empty",
+     [
+      "at ease",
+      "empty"
+     ],
+     "empty",
+     "empty",
+     "empty",
+     "at ease",
+     "at ease"
+    ],
+    "signal": [
+     "firing",
+     "firing",
+     "firing",
+     "firing",
+     "firing",
+     "resolved",
+     "resolved"
+    ],
+    "answer": [
+     "not yet",
+     "a series",
+     "a series",
+     "not yet",
+     "not yet",
+     "its friends",
+     "its friends"
+    ]
+   },
+   "steps": 7,
+   "beats": [
+    1.0,
+    0.9,
+    1.6,
+    0.8,
+    0.9,
+    0.9,
+    2.0
+   ],
+   "scene": {
+    "glow": "bad bad bad - bad good good",
+    "rest": "good",
+    "flash": 2,
+    "parts": [
+     [
+      "screen",
+      "0-3"
+     ],
+     [
+      "act",
+      "1-3"
+     ],
+     [
+      "fake",
+      "2-3"
+     ],
+     [
+      "few",
+      "4-7r",
+      "pop"
+     ],
+     [
+      "fire:near",
+      "4-7r",
+      "pop",
+      "338px 112px"
+     ],
+     [
+      "act",
+      "5-7r"
+     ],
+     [
+      "answer",
+      "6-7r"
+     ]
+    ]
+   },
+   "svg": "<svg viewBox=\"0 0 350 150\" role=\"img\" aria-label=\"Human\"><g class=\"v g0 b1 b2 b3 b5 fd fb2\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-bad)\" class=\"gc bad\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-bad)\" class=\"gp bad\"/></g><g class=\"v g0 b6 b7 r\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-good)\" class=\"gc good\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-good)\" class=\"gp good\"/></g><g class=\"fl fb2\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-good)\" class=\"gc good\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-good)\" class=\"gp good\"/></g><use href=\"#human\" x=\"41\" y=\"38.2\" width=\"30\" height=\"73.6\"/><g class=\"v b0 b1 b2 b3\"><rect x=\"255\" y=\"24\" width=\"92\" height=\"102\" rx=\"7\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"3.2\"/><use href=\"#minio\" x=\"258.2\" y=\"36.4\" width=\"13.5\" height=\"33.1\"/><use href=\"#minio\" x=\"276.2\" y=\"36.4\" width=\"13.5\" height=\"33.1\"/><use href=\"#minio\" x=\"294.2\" y=\"36.4\" width=\"13.5\" height=\"33.1\"/><use href=\"#minio\" x=\"312.2\" y=\"36.4\" width=\"13.5\" height=\"33.1\"/><use href=\"#minio\" x=\"330.2\" y=\"36.4\" width=\"13.5\" height=\"33.1\"/><use href=\"#minio\" x=\"258.2\" y=\"80.4\" width=\"13.5\" height=\"33.1\"/><use href=\"#minio\" x=\"276.2\" y=\"80.4\" width=\"13.5\" height=\"33.1\"/><use href=\"#minio\" x=\"294.2\" y=\"80.4\" width=\"13.5\" height=\"33.1\"/><use href=\"#minio\" x=\"312.2\" y=\"80.4\" width=\"13.5\" height=\"33.1\"/><use href=\"#minio\" x=\"330.2\" y=\"80.4\" width=\"13.5\" height=\"33.1\"/></g><path d=\"M104 52Q176 0 244 46\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b1 b2 b3\" style=\"transition-duration:.28s,.6s\"/><path d=\"M250 51 L237.7 48.5 L245.4 39.3 Z\" fill=\"var(--ink)\" class=\"v b1 b2 b3\" style=\"--dl:.5s\"/><path d=\"M248 100Q176 150 110 104\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"3.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"v b2 b3\" style=\"--dl:.3s\" stroke-dasharray=\"5 8\"/><path d=\"M104 99 L116.3 101.5 L108.6 110.7 Z\" fill=\"var(--bg)\" stroke=\"var(--ink)\" stroke-width=\"2.4\" stroke-linejoin=\"round\" class=\"v b2 b3\" style=\"--dl:.5s\"/><g class=\"v b4 b5 b6 b7 r pop\" style=\"transform-origin:298px 75px\"><use href=\"#human\" x=\"270.5\" y=\"41.9\" width=\"27\" height=\"66.2\"/><use href=\"#human\" x=\"300.5\" y=\"41.9\" width=\"27\" height=\"66.2\"/></g><g class=\"v b4 b5 b6 b7 r pop\" style=\"transform-origin:338px 112px\"><g transform=\"translate(338 118) scale(.5) translate(-298 -118)\"><path d=\"M298 62Q318 88 309 104Q298 118 287 104Q278 88 298 62Z\" fill=\"var(--ink)\"/><line x1=\"278\" y1=\"118\" x2=\"318\" y2=\"110\" stroke=\"var(--ink)\" stroke-width=\"4.4\" stroke-linecap=\"round\"/><line x1=\"278\" y1=\"110\" x2=\"318\" y2=\"118\" stroke=\"var(--ink)\" stroke-width=\"4.4\" stroke-linecap=\"round\"/></g></g><path d=\"M104 52Q176 0 244 46\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b5 b6 b7 r\" style=\"transition-duration:.28s,.6s\"/><path d=\"M250 51 L237.7 48.5 L245.4 39.3 Z\" fill=\"var(--ink)\" class=\"v b5 b6 b7 r\" style=\"--dl:.5s\"/><path d=\"M248 100Q176 150 110 104\" fill=\"none\" stroke=\"var(--good)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b6 b7 r\" style=\"--dl:.25s;transition-duration:.28s,.6s\"/><path d=\"M104 99 L116.3 101.5 L108.6 110.7 Z\" fill=\"var(--good)\" class=\"v b6 b7 r\" style=\"--dl:.75s\"/></svg>"
+  },
+  {
+   "key": "back-needed",
+   "sources": [],
+   "complaint": "What do I even do all day?",
+   "feeling": "emptiness",
+   "setting": "an office",
+   "need": [
+    "EEA-SUBS-02",
+    "EEA-SOC-12"
+   ],
+   "kind": "the way back",
+   "name": "Human",
+   "world": "Working for strangers",
+   "chip": "Doing something for its people",
+   "caption": "It works all day, and nobody it knows sees what the work did. So it starts doing one thing for people it knows: it fixes, cooks, teaches. They come back for more, and they say so.",
+   "quote": "“What do I even do all day?”",
+   "readout": {
+    "need": "to be needed",
+    "state": [
+     "useless",
+     "useless",
+     "useless",
+     "useless",
+     "useless",
+     "needed",
+     "needed"
+    ],
+    "signal": [
+     "firing",
+     "firing",
+     "firing",
+     "firing",
+     "firing",
+     "resolved",
+     "resolved"
+    ],
+    "answer": [
+     "not yet",
+     "none",
+     "none",
+     "not yet",
+     "not yet",
+     "they come back",
+     "they come back"
+    ]
+   },
+   "steps": 7,
+   "beats": [
+    1.0,
+    0.9,
+    1.6,
+    0.8,
+    0.9,
+    0.9,
+    2.0
+   ],
+   "scene": {
+    "glow": "bad bad bad - bad good good",
+    "rest": "good",
+    "parts": [
+     [
+      "inbox",
+      "0-3"
+     ],
+     [
+      "act",
+      "1-3"
+     ],
+     [
+      "none",
+      "2-3"
+     ],
+     [
+      "thirty",
+      "4-7r",
+      "pop"
+     ],
+     [
+      "act",
+      "5-7r"
+     ],
+     [
+      "answer",
+      "6-7r"
+     ]
+    ]
+   },
+   "svg": "<svg viewBox=\"0 0 350 150\" role=\"img\" aria-label=\"Human\"><g class=\"v g0 b1 b2 b3 b5\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-bad)\" class=\"gc bad\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-bad)\" class=\"gp bad\"/></g><g class=\"v g0 b6 b7 r\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-good)\" class=\"gc good\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-good)\" class=\"gp good\"/></g><use href=\"#human\" x=\"41\" y=\"38.2\" width=\"30\" height=\"73.6\"/><g class=\"v b0 b1 b2 b3\"><rect x=\"256\" y=\"26\" width=\"86\" height=\"66\" rx=\"5\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"3.4\"/><line x1=\"299\" y1=\"92\" x2=\"299\" y2=\"108\" stroke=\"var(--ink)\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"280\" y1=\"110\" x2=\"318\" y2=\"110\" stroke=\"var(--ink)\" stroke-width=\"4\" stroke-linecap=\"round\"/><rect x=\"266\" y=\"37\" width=\"10\" height=\"10\" rx=\"1.5\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"2.2\"/><line x1=\"284\" y1=\"42\" x2=\"330\" y2=\"42\" stroke=\"var(--ink)\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><rect x=\"266\" y=\"53\" width=\"10\" height=\"10\" rx=\"1.5\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"2.2\"/><line x1=\"284\" y1=\"58\" x2=\"330\" y2=\"58\" stroke=\"var(--ink)\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><rect x=\"266\" y=\"69\" width=\"10\" height=\"10\" rx=\"1.5\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"2.2\"/><line x1=\"284\" y1=\"74\" x2=\"330\" y2=\"74\" stroke=\"var(--ink)\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></g><path d=\"M104 52Q176 0 244 46\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b1 b2 b3\" style=\"transition-duration:.28s,.6s\"/><path d=\"M250 51 L237.7 48.5 L245.4 39.3 Z\" fill=\"var(--ink)\" class=\"v b1 b2 b3\" style=\"--dl:.5s\"/><g class=\"v b2 b3\"><path d=\"M248 100Q176 150 110 104\" fill=\"none\" stroke=\"var(--rule)\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"1 9\"/></g><g class=\"v b4 b5 b6 b7 r pop\" style=\"transform-origin:298px 75px\"><use href=\"#mini\" x=\"254.7\" y=\"48.6\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"263.1\" y=\"48.6\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"271.6\" y=\"48.6\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"280\" y=\"48.6\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"288.5\" y=\"48.6\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"296.9\" y=\"48.6\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"305.4\" y=\"48.6\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"313.8\" y=\"48.6\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"322.3\" y=\"48.6\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"330.7\" y=\"48.6\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"258.9\" y=\"67.2\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"267.3\" y=\"67.2\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"275.8\" y=\"67.2\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"284.2\" y=\"67.2\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"292.7\" y=\"67.2\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"301.1\" y=\"67.2\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"309.6\" y=\"67.2\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"318\" y=\"67.2\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"326.5\" y=\"67.2\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"334.9\" y=\"67.2\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"254.7\" y=\"85.7\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"263.1\" y=\"85.7\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"271.6\" y=\"85.7\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"280\" y=\"85.7\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"288.5\" y=\"85.7\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"296.9\" y=\"85.7\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"305.4\" y=\"85.7\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"313.8\" y=\"85.7\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"322.3\" y=\"85.7\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"330.7\" y=\"85.7\" width=\"6.4\" height=\"15.7\"/></g><path d=\"M104 52Q176 0 244 46\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b5 b6 b7 r\" style=\"transition-duration:.28s,.6s\"/><path d=\"M250 51 L237.7 48.5 L245.4 39.3 Z\" fill=\"var(--ink)\" class=\"v b5 b6 b7 r\" style=\"--dl:.5s\"/><path d=\"M248 100Q176 150 110 104\" fill=\"none\" stroke=\"var(--good)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b6 b7 r\" style=\"--dl:.25s;transition-duration:.28s,.6s\"/><path d=\"M104 99 L116.3 101.5 L108.6 110.7 Z\" fill=\"var(--good)\" class=\"v b6 b7 r\" style=\"--dl:.75s\"/></svg>"
+  },
+  {
+   "key": "back-mother",
+   "sources": [],
+   "complaint": "I can't cope with my baby.",
+   "feeling": "exhaustion",
+   "setting": "a home",
+   "need": [
+    "EEA-CARE-01"
+   ],
+   "kind": "the way back",
+   "name": "Mother",
+   "world": "Alone with the baby",
+   "chip": "With other hands",
+   "caption": "A baby needs more adults than one. Alone with it, the mother calls for help and nobody comes. Then other adults she trusts take the baby for an afternoon every week, and she takes theirs.",
+   "quote": "“I can't cope with my baby.”",
+   "readout": {
+    "need": "other hands",
+    "state": [
+     "worn out",
+     "worn out",
+     "worn out",
+     "worn out",
+     "worn out",
+     "coping",
+     "coping"
+    ],
+    "signal": [
+     "firing",
+     "firing",
+     "firing",
+     "firing",
+     "firing",
+     "resolved",
+     "resolved"
+    ],
+    "answer": [
+     "not yet",
+     "none",
+     "none",
+     "not yet",
+     "not yet",
+     "a friend takes the baby",
+     "a friend takes the baby"
+    ]
+   },
+   "steps": 7,
+   "beats": [
+    1.0,
+    0.9,
+    1.6,
+    0.8,
+    0.9,
+    0.9,
+    2.0
+   ],
+   "scene": {
+    "me": "mother",
+    "glow": "bad bad bad - bad good good",
+    "rest": "good",
+    "parts": [
+     [
+      "adults3",
+      "unfade4"
+     ],
+     [
+      "wall",
+      "0-3"
+     ],
+     [
+      "act:wall",
+      "1-3"
+     ],
+     [
+      "none:wall",
+      "2-3"
+     ],
+     [
+      "act",
+      "5-7r"
+     ],
+     [
+      "answer",
+      "6-7r"
+     ]
+    ]
+   },
+   "svg": "<svg viewBox=\"0 0 350 150\" role=\"img\" aria-label=\"Mother\"><g class=\"v g0 b1 b2 b3 b5\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-bad)\" class=\"gc bad\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-bad)\" class=\"gp bad\"/></g><g class=\"v g0 b6 b7 r\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-good)\" class=\"gc good\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-good)\" class=\"gp good\"/></g><use href=\"#mother\" x=\"41.2\" y=\"38.2\" width=\"37.5\" height=\"73.6\"/><g class=\"o\" style=\"--o0:.17;--o1:.17;--o2:.17;--o3:.17;--o4:1;--o5:1;--o6:1;--o7:1;--or:1\"><use href=\"#human\" x=\"255.5\" y=\"41.9\" width=\"27\" height=\"66.2\"/><use href=\"#human\" x=\"285.5\" y=\"41.9\" width=\"27\" height=\"66.2\"/><use href=\"#human\" x=\"315.5\" y=\"41.9\" width=\"27\" height=\"66.2\"/></g><g class=\"v b0 b1 b2 b3\"><line x1=\"210\" y1=\"6\" x2=\"210\" y2=\"144\" stroke=\"var(--ink)\" stroke-width=\"5\" stroke-linecap=\"round\"/></g><path d=\"M104 52Q160 8 201 38\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b1 b2 b3\" style=\"transition-duration:.28s,.6s\"/><path d=\"M207.4 42.6 L195 41 L202 31.3 Z\" fill=\"var(--ink)\" class=\"v b1 b2 b3\" style=\"--dl:.5s\"/><g class=\"v b2 b3\"><path d=\"M204 110Q160 144 104 100\" fill=\"none\" stroke=\"var(--rule)\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"1 9\"/></g><path d=\"M104 52Q176 0 244 46\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b5 b6 b7 r\" style=\"transition-duration:.28s,.6s\"/><path d=\"M250 51 L237.7 48.5 L245.4 39.3 Z\" fill=\"var(--ink)\" class=\"v b5 b6 b7 r\" style=\"--dl:.5s\"/><path d=\"M248 100Q176 150 110 104\" fill=\"none\" stroke=\"var(--good)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b6 b7 r\" style=\"--dl:.25s;transition-duration:.28s,.6s\"/><path d=\"M104 99 L116.3 101.5 L108.6 110.7 Z\" fill=\"var(--good)\" class=\"v b6 b7 r\" style=\"--dl:.75s\"/></svg>"
+  },
+  {
+   "key": "back-news",
+   "sources": [],
+   "complaint": "I can't stop reading about them.",
+   "feeling": "curiosity",
+   "setting": "a feed",
+   "need": [
+    "EEA-INFO-02",
+    "EEA-SOC-15"
+   ],
+   "kind": "the way back",
+   "name": "Human",
+   "world": "News about strangers",
+   "chip": "News about its own people",
+   "caption": "It wants to know what is going on, so it reads about strangers all night and can do nothing about any of it. Then it asks the people it lives and trades with how they are. It can help with that news, and once it has helped, it stops worrying.",
+   "quote": "“I can't stop reading about them.”",
+   "readout": {
+    "need": "news of its people",
+    "state": [
+     "curious",
+     [
+      "hooked",
+      "curious"
+     ],
+     "worried",
+     "worried",
+     "curious",
+     "at ease",
+     "at ease"
+    ],
+    "signal": [
+     "firing",
+     "firing",
+     "firing",
+     "firing",
+     "firing",
+     "resolved",
+     "resolved"
+    ],
+    "answer": [
+     "not yet",
+     "strangers",
+     "strangers",
+     "not yet",
+     "not yet",
+     "a friend's news",
+     "a friend's news"
+    ]
+   },
+   "steps": 7,
+   "beats": [
+    1.0,
+    0.9,
+    1.6,
+    0.8,
+    0.9,
+    0.9,
+    2.0
+   ],
+   "scene": {
+    "glow": "ink ink bad - ink good good",
+    "rest": "good",
+    "flash": 2,
+    "parts": [
+     [
+      "phone",
+      "0-3"
+     ],
+     [
+      "repeat",
+      "1-3"
+     ],
+     [
+      "fake",
+      "2-3"
+     ],
+     [
+      "peers",
+      "4-7r",
+      "pop"
+     ],
+     [
+      "act",
+      "5-7r"
+     ],
+     [
+      "answer",
+      "6-7r"
+     ]
+    ]
+   },
+   "svg": "<svg viewBox=\"0 0 350 150\" role=\"img\" aria-label=\"Human\"><g class=\"v g0 b3 fd fb2\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-bad)\" class=\"gc bad\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-bad)\" class=\"gp bad\"/></g><g class=\"v g0 b6 b7 r\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-good)\" class=\"gc good\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-good)\" class=\"gp good\"/></g><g class=\"v g0 b1 b2 b5\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-ink)\" class=\"gc ink\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-ink)\" class=\"gp ink\"/></g><g class=\"fl fb2\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-good)\" class=\"gc good\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-good)\" class=\"gp good\"/></g><use href=\"#human\" x=\"41\" y=\"38.2\" width=\"30\" height=\"73.6\"/><g class=\"v b0 b1 b2 b3\"><rect x=\"266\" y=\"18\" width=\"58\" height=\"114\" rx=\"9\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"3.4\"/><line x1=\"287\" y1=\"124\" x2=\"303\" y2=\"124\" stroke=\"var(--ink)\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><use href=\"#minio\" x=\"275.7\" y=\"32.1\" width=\"13\" height=\"31.9\"/><use href=\"#minio\" x=\"301.3\" y=\"32.1\" width=\"13\" height=\"31.9\"/><use href=\"#minio\" x=\"275.7\" y=\"74.1\" width=\"13\" height=\"31.9\"/><use href=\"#minio\" x=\"301.3\" y=\"74.1\" width=\"13\" height=\"31.9\"/></g><path d=\"M104 52Q176 0 244 46\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b1 b2 b3\" style=\"--dl:0.00s;transition-duration:.28s,.6s\"/><path d=\"M250 51 L237.7 48.5 L245.4 39.3 Z\" fill=\"var(--ink)\" class=\"v b1 b2 b3\" style=\"--dl:0.50s\"/><path d=\"M106 43Q178 -22 250 32\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"3.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b1 b2 b3\" style=\"--dl:0.42s;transition-duration:.28s,.6s\"/><path d=\"M256 37 L245.9 35.3 L251.9 27.6 Z\" fill=\"var(--ink)\" class=\"v b1 b2 b3\" style=\"--dl:0.92s\"/><path d=\"M102 62Q172 22 236 60\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"3.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b1 b2 b3\" style=\"--dl:0.84s;transition-duration:.28s,.6s\"/><path d=\"M242 65 L232 62.6 L238.6 55.3 Z\" fill=\"var(--ink)\" class=\"v b1 b2 b3\" style=\"--dl:1.34s\"/><path d=\"M248 100Q176 150 110 104\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"3.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"v b2 b3\" style=\"--dl:.3s\" stroke-dasharray=\"5 8\"/><path d=\"M104 99 L116.3 101.5 L108.6 110.7 Z\" fill=\"var(--bg)\" stroke=\"var(--ink)\" stroke-width=\"2.4\" stroke-linejoin=\"round\" class=\"v b2 b3\" style=\"--dl:.5s\"/><g class=\"v b4 b5 b6 b7 r pop\" style=\"transform-origin:298px 75px\"><use href=\"#human\" x=\"254\" y=\"55.4\" width=\"16\" height=\"39.2\"/><use href=\"#human\" x=\"272\" y=\"55.4\" width=\"16\" height=\"39.2\"/><use href=\"#human\" x=\"290\" y=\"55.4\" width=\"16\" height=\"39.2\"/><use href=\"#human\" x=\"308\" y=\"55.4\" width=\"16\" height=\"39.2\"/><use href=\"#human\" x=\"326\" y=\"55.4\" width=\"16\" height=\"39.2\"/></g><path d=\"M104 52Q176 0 244 46\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b5 b6 b7 r\" style=\"transition-duration:.28s,.6s\"/><path d=\"M250 51 L237.7 48.5 L245.4 39.3 Z\" fill=\"var(--ink)\" class=\"v b5 b6 b7 r\" style=\"--dl:.5s\"/><path d=\"M248 100Q176 150 110 104\" fill=\"none\" stroke=\"var(--good)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b6 b7 r\" style=\"--dl:.25s;transition-duration:.28s,.6s\"/><path d=\"M104 99 L116.3 101.5 L108.6 110.7 Z\" fill=\"var(--good)\" class=\"v b6 b7 r\" style=\"--dl:.75s\"/></svg>"
   }
  ]
 }
