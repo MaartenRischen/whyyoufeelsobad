@@ -2290,7 +2290,7 @@
       "3"
      ],
      [
-      "bearp:news",
+      "war",
       "4-7r",
       "pop"
      ],
@@ -2300,7 +2300,7 @@
      ]
     ]
    },
-   "svg": "<svg viewBox=\"0 0 350 150\" role=\"img\" aria-label=\"Human\"><g class=\"v g0 b1 b2 b5 b6 b7 r\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-bad)\" class=\"gc bad\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-bad)\" class=\"gp bad\"/></g><g class=\"v g0 b3\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-good)\" class=\"gc good\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-good)\" class=\"gp good\"/></g><use href=\"#human\" x=\"41\" y=\"38.2\" width=\"30\" height=\"73.6\"/><g class=\"v b1 b2 pop\" style=\"transform-origin:298px 75px\"><use href=\"#bear\" x=\"254\" y=\"46.1\" width=\"84\" height=\"57.8\" transform=\"translate(592 0) scale(-1 1)\"/></g><path d=\"M104 52Q176 0 244 46\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b2\" style=\"transition-duration:.28s,.6s\"/><path d=\"M250 51 L237.7 48.5 L245.4 39.3 Z\" fill=\"var(--ink)\" class=\"v b2\" style=\"--dl:.5s\"/><g class=\"v b3\"><use href=\"#bear\" x=\"307\" y=\"110.3\" width=\"34\" height=\"23.4\"/></g><g class=\"v b4 b5 b6 b7 r pop\" style=\"transform-origin:298px 75px\"><rect x=\"255\" y=\"24\" width=\"92\" height=\"102\" rx=\"7\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"3.2\"/><use href=\"#bear\" x=\"263\" y=\"35\" width=\"32\" height=\"22\" transform=\"translate(558 0) scale(-1 1)\"/><use href=\"#bear\" x=\"307\" y=\"35\" width=\"32\" height=\"22\" transform=\"translate(646 0) scale(-1 1)\"/><use href=\"#bear\" x=\"263\" y=\"65\" width=\"32\" height=\"22\" transform=\"translate(558 0) scale(-1 1)\"/><use href=\"#bear\" x=\"307\" y=\"65\" width=\"32\" height=\"22\" transform=\"translate(646 0) scale(-1 1)\"/><use href=\"#bear\" x=\"263\" y=\"95\" width=\"32\" height=\"22\" transform=\"translate(558 0) scale(-1 1)\"/><use href=\"#bear\" x=\"307\" y=\"95\" width=\"32\" height=\"22\" transform=\"translate(646 0) scale(-1 1)\"/></g><g class=\"v b5 b6 b7 r\" style=\"--dl:0.00s\"><line x1=\"252\" y1=\"14\" x2=\"108.5\" y2=\"58.7\" stroke=\"var(--ink)\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><path d=\"M100.9 61 L107.9 53.8 L110.7 63 Z\" fill=\"var(--ink)\"/></g><g class=\"v b5 b6 b7 r\" style=\"--dl:0.09s\"><line x1=\"252\" y1=\"34\" x2=\"109.8\" y2=\"63.7\" stroke=\"var(--ink)\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><path d=\"M102 65.4 L109.6 58.9 L111.6 68.3 Z\" fill=\"var(--ink)\"/></g><g class=\"v b5 b6 b7 r\" style=\"--dl:0.18s\"><line x1=\"252\" y1=\"54\" x2=\"110.7\" y2=\"69.1\" stroke=\"var(--ink)\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><path d=\"M102.7 70 L111 64.3 L112 73.8 Z\" fill=\"var(--ink)\"/></g><g class=\"v b5 b6 b7 r\" style=\"--dl:0.27s\"><line x1=\"252\" y1=\"75\" x2=\"111\" y2=\"75\" stroke=\"var(--ink)\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><path d=\"M103 75 L111.8 70.2 L111.8 79.8 Z\" fill=\"var(--ink)\"/></g><g class=\"v b5 b6 b7 r\" style=\"--dl:0.36s\"><line x1=\"252\" y1=\"96\" x2=\"110.7\" y2=\"80.9\" stroke=\"var(--ink)\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><path d=\"M102.7 80 L112 76.2 L111 85.7 Z\" fill=\"var(--ink)\"/></g><g class=\"v b5 b6 b7 r\" style=\"--dl:0.45s\"><line x1=\"252\" y1=\"116\" x2=\"109.8\" y2=\"86.3\" stroke=\"var(--ink)\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><path d=\"M102 84.6 L111.6 81.7 L109.6 91.1 Z\" fill=\"var(--ink)\"/></g><g class=\"v b5 b6 b7 r\" style=\"--dl:0.54s\"><line x1=\"252\" y1=\"136\" x2=\"108.5\" y2=\"91.3\" stroke=\"var(--ink)\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><path d=\"M100.9 89 L110.7 87 L107.9 96.2 Z\" fill=\"var(--ink)\"/></g></svg>"
+   "svg": "<svg viewBox=\"0 0 350 150\" role=\"img\" aria-label=\"Human\"><g class=\"v g0 b1 b2 b5 b6 b7 r\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-bad)\" class=\"gc bad\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-bad)\" class=\"gp bad\"/></g><g class=\"v g0 b3\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-good)\" class=\"gc good\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-good)\" class=\"gp good\"/></g><use href=\"#human\" x=\"41\" y=\"38.2\" width=\"30\" height=\"73.6\"/><g class=\"v b1 b2 pop\" style=\"transform-origin:298px 75px\"><use href=\"#bear\" x=\"254\" y=\"46.1\" width=\"84\" height=\"57.8\" transform=\"translate(592 0) scale(-1 1)\"/></g><path d=\"M104 52Q176 0 244 46\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b2\" style=\"transition-duration:.28s,.6s\"/><path d=\"M250 51 L237.7 48.5 L245.4 39.3 Z\" fill=\"var(--ink)\" class=\"v b2\" style=\"--dl:.5s\"/><g class=\"v b3\"><use href=\"#bear\" x=\"307\" y=\"110.3\" width=\"34\" height=\"23.4\"/></g><g class=\"v b4 b5 b6 b7 r pop\" style=\"transform-origin:298px 75px\"><rect x=\"255\" y=\"24\" width=\"92\" height=\"102\" rx=\"7\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"3.4\"/><line x1=\"260\" y1=\"112\" x2=\"342\" y2=\"112\" stroke=\"var(--ink)\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><path d=\"M264 112V64L268 59L271 66L275 55L279 63L283 58V112Z\" fill=\"var(--ink)\"/><path d=\"M298 112V80L302 74L306 82L310 71L315 78L318 74V112Z\" fill=\"var(--ink)\"/><rect x=\"267\" y=\"72\" width=\"4\" height=\"5\" rx=\"0\" fill=\"var(--bg)\" stroke=\"var(--ink)\" stroke-width=\"0\"/><rect x=\"276\" y=\"72\" width=\"4\" height=\"5\" rx=\"0\" fill=\"var(--bg)\" stroke=\"var(--ink)\" stroke-width=\"0\"/><rect x=\"267\" y=\"86\" width=\"4\" height=\"5\" rx=\"0\" fill=\"var(--bg)\" stroke=\"var(--ink)\" stroke-width=\"0\"/><rect x=\"276\" y=\"86\" width=\"4\" height=\"5\" rx=\"0\" fill=\"var(--bg)\" stroke=\"var(--ink)\" stroke-width=\"0\"/><rect x=\"267\" y=\"100\" width=\"4\" height=\"5\" rx=\"0\" fill=\"var(--bg)\" stroke=\"var(--ink)\" stroke-width=\"0\"/><rect x=\"302\" y=\"90\" width=\"4\" height=\"5\" rx=\"0\" fill=\"var(--bg)\" stroke=\"var(--ink)\" stroke-width=\"0\"/><rect x=\"311\" y=\"90\" width=\"4\" height=\"5\" rx=\"0\" fill=\"var(--bg)\" stroke=\"var(--ink)\" stroke-width=\"0\"/><rect x=\"302\" y=\"101\" width=\"4\" height=\"5\" rx=\"0\" fill=\"var(--bg)\" stroke=\"var(--ink)\" stroke-width=\"0\"/><path d=\"M261.5 60.0Q258.1 48.5 264.9 40.5Q266.1 49.6 270.7 46.2Q269.6 34.7 275.3 26.7Q276.4 39.3 278.8 42.8Q279.9 49.6 284.5 35.9Q287.9 49.6 284.5 60.0Z\" fill=\"var(--ink)\"/><path d=\"M299.5 76.0Q296.6 66.5 302.4 59.9Q303.3 67.5 307.1 64.6Q306.1 55.1 310.9 48.5Q311.9 58.9 313.8 61.8Q314.7 67.5 318.5 56.0Q321.4 67.5 318.5 76.0Z\" fill=\"var(--ink)\"/><circle cx=\"276\" cy=\"30\" r=\"5\" fill=\"var(--dim)\" opacity=\".5\"/><circle cx=\"284\" cy=\"27\" r=\"6.5\" fill=\"var(--dim)\" opacity=\".5\"/><circle cx=\"294\" cy=\"30\" r=\"5.5\" fill=\"var(--dim)\" opacity=\".5\"/><circle cx=\"312\" cy=\"44\" r=\"4.5\" fill=\"var(--dim)\" opacity=\".5\"/><circle cx=\"319\" cy=\"39\" r=\"5.5\" fill=\"var(--dim)\" opacity=\".5\"/><circle cx=\"328\" cy=\"42\" r=\"4\" fill=\"var(--dim)\" opacity=\".5\"/><path d=\"M318 110L322 100H343L345 110Z\" fill=\"var(--ink)\"/><rect x=\"326\" y=\"92\" width=\"14\" height=\"9\" rx=\"3\" fill=\"var(--ink)\" stroke=\"var(--ink)\" stroke-width=\"0\"/><line x1=\"327\" y1=\"96\" x2=\"308\" y2=\"96\" stroke=\"var(--ink)\" stroke-width=\"3\" stroke-linecap=\"round\"/><rect x=\"316\" y=\"108\" width=\"30\" height=\"6\" rx=\"3\" fill=\"var(--ink)\" stroke=\"var(--ink)\" stroke-width=\"0\"/></g><g class=\"v b5 b6 b7 r\" style=\"--dl:0.00s\"><line x1=\"252\" y1=\"14\" x2=\"108.5\" y2=\"58.7\" stroke=\"var(--ink)\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><path d=\"M100.9 61 L107.9 53.8 L110.7 63 Z\" fill=\"var(--ink)\"/></g><g class=\"v b5 b6 b7 r\" style=\"--dl:0.09s\"><line x1=\"252\" y1=\"34\" x2=\"109.8\" y2=\"63.7\" stroke=\"var(--ink)\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><path d=\"M102 65.4 L109.6 58.9 L111.6 68.3 Z\" fill=\"var(--ink)\"/></g><g class=\"v b5 b6 b7 r\" style=\"--dl:0.18s\"><line x1=\"252\" y1=\"54\" x2=\"110.7\" y2=\"69.1\" stroke=\"var(--ink)\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><path d=\"M102.7 70 L111 64.3 L112 73.8 Z\" fill=\"var(--ink)\"/></g><g class=\"v b5 b6 b7 r\" style=\"--dl:0.27s\"><line x1=\"252\" y1=\"75\" x2=\"111\" y2=\"75\" stroke=\"var(--ink)\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><path d=\"M103 75 L111.8 70.2 L111.8 79.8 Z\" fill=\"var(--ink)\"/></g><g class=\"v b5 b6 b7 r\" style=\"--dl:0.36s\"><line x1=\"252\" y1=\"96\" x2=\"110.7\" y2=\"80.9\" stroke=\"var(--ink)\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><path d=\"M102.7 80 L112 76.2 L111 85.7 Z\" fill=\"var(--ink)\"/></g><g class=\"v b5 b6 b7 r\" style=\"--dl:0.45s\"><line x1=\"252\" y1=\"116\" x2=\"109.8\" y2=\"86.3\" stroke=\"var(--ink)\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><path d=\"M102 84.6 L111.6 81.7 L109.6 91.1 Z\" fill=\"var(--ink)\"/></g><g class=\"v b5 b6 b7 r\" style=\"--dl:0.54s\"><line x1=\"252\" y1=\"136\" x2=\"108.5\" y2=\"91.3\" stroke=\"var(--ink)\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><path d=\"M100.9 89 L110.7 87 L107.9 96.2 Z\" fill=\"var(--ink)\"/></g></svg>"
   },
   {
    "key": "work-result",
@@ -6094,6 +6094,1444 @@
     ]
    },
    "svg": "<svg viewBox=\"0 0 350 150\" role=\"img\" aria-label=\"Human\"><g class=\"v g0 b3 fd fb2\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-bad)\" class=\"gc bad\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-bad)\" class=\"gp bad\"/></g><g class=\"v g0 b6 b7 r\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-good)\" class=\"gc good\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-good)\" class=\"gp good\"/></g><g class=\"v g0 b1 b2 b5\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-ink)\" class=\"gc ink\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-ink)\" class=\"gp ink\"/></g><g class=\"fl fb2\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-good)\" class=\"gc good\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-good)\" class=\"gp good\"/></g><use href=\"#human\" x=\"41\" y=\"38.2\" width=\"30\" height=\"73.6\"/><g class=\"v b0 b1 b2 b3\"><rect x=\"266\" y=\"18\" width=\"58\" height=\"114\" rx=\"9\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"3.4\"/><line x1=\"287\" y1=\"124\" x2=\"303\" y2=\"124\" stroke=\"var(--ink)\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><use href=\"#minio\" x=\"275.7\" y=\"32.1\" width=\"13\" height=\"31.9\"/><use href=\"#minio\" x=\"301.3\" y=\"32.1\" width=\"13\" height=\"31.9\"/><use href=\"#minio\" x=\"275.7\" y=\"74.1\" width=\"13\" height=\"31.9\"/><use href=\"#minio\" x=\"301.3\" y=\"74.1\" width=\"13\" height=\"31.9\"/></g><path d=\"M104 52Q176 0 244 46\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b1 b2 b3\" style=\"--dl:0.00s;transition-duration:.28s,.6s\"/><path d=\"M250 51 L237.7 48.5 L245.4 39.3 Z\" fill=\"var(--ink)\" class=\"v b1 b2 b3\" style=\"--dl:0.50s\"/><path d=\"M106 43Q178 -22 250 32\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"3.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b1 b2 b3\" style=\"--dl:0.42s;transition-duration:.28s,.6s\"/><path d=\"M256 37 L245.9 35.3 L251.9 27.6 Z\" fill=\"var(--ink)\" class=\"v b1 b2 b3\" style=\"--dl:0.92s\"/><path d=\"M102 62Q172 22 236 60\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"3.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b1 b2 b3\" style=\"--dl:0.84s;transition-duration:.28s,.6s\"/><path d=\"M242 65 L232 62.6 L238.6 55.3 Z\" fill=\"var(--ink)\" class=\"v b1 b2 b3\" style=\"--dl:1.34s\"/><path d=\"M248 100Q176 150 110 104\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"3.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"v b2 b3\" style=\"--dl:.3s\" stroke-dasharray=\"5 8\"/><path d=\"M104 99 L116.3 101.5 L108.6 110.7 Z\" fill=\"var(--bg)\" stroke=\"var(--ink)\" stroke-width=\"2.4\" stroke-linejoin=\"round\" class=\"v b2 b3\" style=\"--dl:.5s\"/><g class=\"v b4 b5 b6 b7 r pop\" style=\"transform-origin:298px 75px\"><use href=\"#human\" x=\"254\" y=\"55.4\" width=\"16\" height=\"39.2\"/><use href=\"#human\" x=\"272\" y=\"55.4\" width=\"16\" height=\"39.2\"/><use href=\"#human\" x=\"290\" y=\"55.4\" width=\"16\" height=\"39.2\"/><use href=\"#human\" x=\"308\" y=\"55.4\" width=\"16\" height=\"39.2\"/><use href=\"#human\" x=\"326\" y=\"55.4\" width=\"16\" height=\"39.2\"/></g><path d=\"M104 52Q176 0 244 46\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b5 b6 b7 r\" style=\"transition-duration:.28s,.6s\"/><path d=\"M250 51 L237.7 48.5 L245.4 39.3 Z\" fill=\"var(--ink)\" class=\"v b5 b6 b7 r\" style=\"--dl:.5s\"/><path d=\"M248 100Q176 150 110 104\" fill=\"none\" stroke=\"var(--good)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b6 b7 r\" style=\"--dl:.25s;transition-duration:.28s,.6s\"/><path d=\"M104 99 L116.3 101.5 L108.6 110.7 Z\" fill=\"var(--good)\" class=\"v b6 b7 r\" style=\"--dl:.75s\"/></svg>"
+  },
+  {
+   "key": "alarm",
+   "sources": [],
+   "complaint": "I still jump at every sound.",
+   "feeling": "fear",
+   "setting": "among strangers",
+   "need": [
+    "EEA-THREAT-03",
+    "EEA-SOC-02"
+   ],
+   "kind": "no answer",
+   "name": "Human",
+   "world": "Among people who saw it",
+   "chip": "Among strangers",
+   "caption": "The brain learns a danger in one go and keeps the alarm ready. It never unlearns the danger, and it can learn that you are safe now. In a camp the danger passed among people who had seen it too. Now the people around you saw nothing, and the alarm stays on.",
+   "quote": "“I still jump at every sound.”",
+   "readout": {
+    "need": "to know it is over",
+    "state": [
+     "afraid",
+     "afraid",
+     "safe",
+     "safe",
+     "afraid",
+     "afraid",
+     "afraid"
+    ],
+    "signal": [
+     "firing",
+     "firing",
+     "resolved",
+     "resolved",
+     "firing",
+     "firing",
+     "firing"
+    ],
+    "answer": [
+     "not yet",
+     "not yet",
+     "people who saw it",
+     "none",
+     "none",
+     "none",
+     "nobody saw it"
+    ]
+   },
+   "steps": 7,
+   "beats": [
+    1.0,
+    0.9,
+    1.6,
+    0.8,
+    0.9,
+    0.9,
+    2.0
+   ],
+   "scene": {
+    "glow": "bad bad good - bad bad bad",
+    "parts": [
+     [
+      "bearp",
+      "1-2",
+      "pop"
+     ],
+     [
+      "act",
+      "2"
+     ],
+     [
+      "people",
+      "3",
+      "pop"
+     ],
+     [
+      "answer",
+      "3"
+     ],
+     [
+      "bearp",
+      "5",
+      "pop"
+     ],
+     [
+      "act",
+      "5"
+     ],
+     [
+      "passers",
+      "6-7r",
+      "roll"
+     ],
+     [
+      "none",
+      "7r"
+     ]
+    ]
+   },
+   "svg": "<svg viewBox=\"0 0 350 150\" role=\"img\" aria-label=\"Human\"><g class=\"v g0 b1 b2 b5 b6 b7 r\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-bad)\" class=\"gc bad\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-bad)\" class=\"gp bad\"/></g><g class=\"v g0 b3\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-good)\" class=\"gc good\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-good)\" class=\"gp good\"/></g><use href=\"#human\" x=\"41\" y=\"38.2\" width=\"30\" height=\"73.6\"/><g class=\"v b1 b2 pop\" style=\"transform-origin:298px 75px\"><use href=\"#bear\" x=\"254\" y=\"46.1\" width=\"84\" height=\"57.8\" transform=\"translate(592 0) scale(-1 1)\"/></g><path d=\"M104 52Q176 0 244 46\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b2\" style=\"transition-duration:.28s,.6s\"/><path d=\"M250 51 L237.7 48.5 L245.4 39.3 Z\" fill=\"var(--ink)\" class=\"v b2\" style=\"--dl:.5s\"/><g class=\"v b3 pop\" style=\"transform-origin:298px 75px\"><use href=\"#human\" x=\"256\" y=\"40.7\" width=\"28\" height=\"68.7\"/><use href=\"#human\" x=\"286\" y=\"40.7\" width=\"28\" height=\"68.7\"/><use href=\"#child\" x=\"317.2\" y=\"62.3\" width=\"19.5\" height=\"45.4\"/></g><path d=\"M248 100Q176 150 110 104\" fill=\"none\" stroke=\"var(--good)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b3\" style=\"--dl:.25s;transition-duration:.28s,.6s\"/><path d=\"M104 99 L116.3 101.5 L108.6 110.7 Z\" fill=\"var(--good)\" class=\"v b3\" style=\"--dl:.75s\"/><g class=\"v b5 pop\" style=\"transform-origin:298px 75px\"><use href=\"#bear\" x=\"254\" y=\"46.1\" width=\"84\" height=\"57.8\" transform=\"translate(592 0) scale(-1 1)\"/></g><path d=\"M104 52Q176 0 244 46\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b5\" style=\"transition-duration:.28s,.6s\"/><path d=\"M250 51 L237.7 48.5 L245.4 39.3 Z\" fill=\"var(--ink)\" class=\"v b5\" style=\"--dl:.5s\"/><g class=\"v b6 b7 r roll\"><svg x=\"246\" y=\"0\" width=\"120\" height=\"150\" viewBox=\"246 0 120 150\"><use href=\"#side\" x=\"247.5\" y=\"34.1\" width=\"13\" height=\"31.9\"/><use href=\"#side\" x=\"266.5\" y=\"34.1\" width=\"13\" height=\"31.9\"/><use href=\"#side\" x=\"285.5\" y=\"34.1\" width=\"13\" height=\"31.9\"/><use href=\"#side\" x=\"304.5\" y=\"34.1\" width=\"13\" height=\"31.9\"/><use href=\"#side\" x=\"323.5\" y=\"34.1\" width=\"13\" height=\"31.9\"/><use href=\"#side\" x=\"342.5\" y=\"34.1\" width=\"13\" height=\"31.9\"/><use href=\"#side\" x=\"361.5\" y=\"34.1\" width=\"13\" height=\"31.9\"/><use href=\"#side\" x=\"255.5\" y=\"86.1\" width=\"13\" height=\"31.9\" transform=\"translate(524 0) scale(-1 1)\"/><use href=\"#side\" x=\"274.5\" y=\"86.1\" width=\"13\" height=\"31.9\" transform=\"translate(562 0) scale(-1 1)\"/><use href=\"#side\" x=\"293.5\" y=\"86.1\" width=\"13\" height=\"31.9\" transform=\"translate(600 0) scale(-1 1)\"/><use href=\"#side\" x=\"312.5\" y=\"86.1\" width=\"13\" height=\"31.9\" transform=\"translate(638 0) scale(-1 1)\"/><use href=\"#side\" x=\"331.5\" y=\"86.1\" width=\"13\" height=\"31.9\" transform=\"translate(676 0) scale(-1 1)\"/><use href=\"#side\" x=\"350.5\" y=\"86.1\" width=\"13\" height=\"31.9\" transform=\"translate(714 0) scale(-1 1)\"/><use href=\"#side\" x=\"369.5\" y=\"86.1\" width=\"13\" height=\"31.9\" transform=\"translate(752 0) scale(-1 1)\"/></svg></g><g class=\"v b7 r\"><path d=\"M248 100Q176 150 110 104\" fill=\"none\" stroke=\"var(--rule)\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"1 9\"/></g></svg>"
+  },
+  {
+   "key": "pill",
+   "sources": [],
+   "complaint": "I've been on pills for years and I still feel low.",
+   "feeling": "low mood",
+   "setting": "a doctor's office",
+   "need": [
+    "EEA-SOC-03",
+    "EEA-SOC-11",
+    "EEA-SUBS-02"
+   ],
+   "kind": "a fake",
+   "name": "Human",
+   "world": "Among its people",
+   "chip": "With a pill",
+   "caption": "Low mood is a signal that your people are missing, your standing is lost or your effort fails. In a camp the people you lived with saw it and closed in. Among strangers nobody answers it, and what comes is a pill that barely beats a sugar pill. The people it asks for are still missing. The way off the pill is the real thing coming in while the dose comes down slowly, with a doctor, never all at once.",
+   "quote": "“I've been on pills for years and I still feel low.”",
+   "readout": {
+    "need": "its people",
+    "state": [
+     "low",
+     "low",
+     "lifted",
+     "lifted",
+     "low",
+     "low",
+     "low"
+    ],
+    "signal": [
+     "firing",
+     "firing",
+     "resolved",
+     "resolved",
+     "firing",
+     "firing",
+     "firing"
+    ],
+    "answer": [
+     "not yet",
+     "not yet",
+     "they close in",
+     "not yet",
+     "not yet",
+     "not yet",
+     "a pill"
+    ]
+   },
+   "steps": 7,
+   "beats": [
+    1.0,
+    0.9,
+    1.6,
+    0.8,
+    0.9,
+    0.9,
+    2.0
+   ],
+   "scene": {
+    "glow": "bad bad good - bad bad bad",
+    "parts": [
+     [
+      "people",
+      "0-3"
+     ],
+     [
+      "act",
+      "2-3"
+     ],
+     [
+      "answer",
+      "3"
+     ],
+     [
+      "passers",
+      "4-5",
+      "roll"
+     ],
+     [
+      "act",
+      "5"
+     ],
+     [
+      "none",
+      "5"
+     ],
+     [
+      "pill",
+      "6-7r",
+      "pop"
+     ],
+     [
+      "act",
+      "6-7r"
+     ],
+     [
+      "fake",
+      "7r"
+     ]
+    ]
+   },
+   "svg": "<svg viewBox=\"0 0 350 150\" role=\"img\" aria-label=\"Human\"><g class=\"v g0 b1 b2 b5 b6 b7 r\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-bad)\" class=\"gc bad\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-bad)\" class=\"gp bad\"/></g><g class=\"v g0 b3\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-good)\" class=\"gc good\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-good)\" class=\"gp good\"/></g><use href=\"#human\" x=\"41\" y=\"38.2\" width=\"30\" height=\"73.6\"/><g class=\"v b0 b1 b2 b3\"><use href=\"#human\" x=\"256\" y=\"40.7\" width=\"28\" height=\"68.7\"/><use href=\"#human\" x=\"286\" y=\"40.7\" width=\"28\" height=\"68.7\"/><use href=\"#child\" x=\"317.2\" y=\"62.3\" width=\"19.5\" height=\"45.4\"/></g><path d=\"M104 52Q176 0 244 46\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b2 b3\" style=\"transition-duration:.28s,.6s\"/><path d=\"M250 51 L237.7 48.5 L245.4 39.3 Z\" fill=\"var(--ink)\" class=\"v b2 b3\" style=\"--dl:.5s\"/><path d=\"M248 100Q176 150 110 104\" fill=\"none\" stroke=\"var(--good)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b3\" style=\"--dl:.25s;transition-duration:.28s,.6s\"/><path d=\"M104 99 L116.3 101.5 L108.6 110.7 Z\" fill=\"var(--good)\" class=\"v b3\" style=\"--dl:.75s\"/><g class=\"v b4 b5 roll\"><svg x=\"246\" y=\"0\" width=\"120\" height=\"150\" viewBox=\"246 0 120 150\"><use href=\"#side\" x=\"247.5\" y=\"34.1\" width=\"13\" height=\"31.9\"/><use href=\"#side\" x=\"266.5\" y=\"34.1\" width=\"13\" height=\"31.9\"/><use href=\"#side\" x=\"285.5\" y=\"34.1\" width=\"13\" height=\"31.9\"/><use href=\"#side\" x=\"304.5\" y=\"34.1\" width=\"13\" height=\"31.9\"/><use href=\"#side\" x=\"323.5\" y=\"34.1\" width=\"13\" height=\"31.9\"/><use href=\"#side\" x=\"342.5\" y=\"34.1\" width=\"13\" height=\"31.9\"/><use href=\"#side\" x=\"361.5\" y=\"34.1\" width=\"13\" height=\"31.9\"/><use href=\"#side\" x=\"255.5\" y=\"86.1\" width=\"13\" height=\"31.9\" transform=\"translate(524 0) scale(-1 1)\"/><use href=\"#side\" x=\"274.5\" y=\"86.1\" width=\"13\" height=\"31.9\" transform=\"translate(562 0) scale(-1 1)\"/><use href=\"#side\" x=\"293.5\" y=\"86.1\" width=\"13\" height=\"31.9\" transform=\"translate(600 0) scale(-1 1)\"/><use href=\"#side\" x=\"312.5\" y=\"86.1\" width=\"13\" height=\"31.9\" transform=\"translate(638 0) scale(-1 1)\"/><use href=\"#side\" x=\"331.5\" y=\"86.1\" width=\"13\" height=\"31.9\" transform=\"translate(676 0) scale(-1 1)\"/><use href=\"#side\" x=\"350.5\" y=\"86.1\" width=\"13\" height=\"31.9\" transform=\"translate(714 0) scale(-1 1)\"/><use href=\"#side\" x=\"369.5\" y=\"86.1\" width=\"13\" height=\"31.9\" transform=\"translate(752 0) scale(-1 1)\"/></svg></g><path d=\"M104 52Q176 0 244 46\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b5\" style=\"transition-duration:.28s,.6s\"/><path d=\"M250 51 L237.7 48.5 L245.4 39.3 Z\" fill=\"var(--ink)\" class=\"v b5\" style=\"--dl:.5s\"/><g class=\"v b5\"><path d=\"M248 100Q176 150 110 104\" fill=\"none\" stroke=\"var(--rule)\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"1 9\"/></g><g class=\"v b6 b7 r pop\" style=\"transform-origin:298px 75px\"><rect x=\"282\" y=\"28\" width=\"32\" height=\"12\" rx=\"2\" fill=\"var(--ink)\" stroke=\"var(--ink)\" stroke-width=\"0\"/><rect x=\"279\" y=\"42\" width=\"38\" height=\"66\" rx=\"6\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"3.4\"/><rect x=\"285\" y=\"56\" width=\"26\" height=\"30\" rx=\"2\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"2.2\"/><line x1=\"298\" y1=\"62\" x2=\"298\" y2=\"80\" stroke=\"var(--ink)\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><line x1=\"289\" y1=\"71\" x2=\"307\" y2=\"71\" stroke=\"var(--ink)\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><g transform=\"rotate(-20 276 122)\"><rect x=\"266\" y=\"117\" width=\"20\" height=\"10\" rx=\"5\" fill=\"var(--ink)\" stroke=\"var(--ink)\" stroke-width=\"0\"/></g><g transform=\"rotate(15 322 124)\"><rect x=\"312\" y=\"119\" width=\"20\" height=\"10\" rx=\"5\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"2.4\"/></g></g><path d=\"M104 52Q176 0 244 46\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b6 b7 r\" style=\"transition-duration:.28s,.6s\"/><path d=\"M250 51 L237.7 48.5 L245.4 39.3 Z\" fill=\"var(--ink)\" class=\"v b6 b7 r\" style=\"--dl:.5s\"/><path d=\"M248 100Q176 150 110 104\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"3.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"v b7 r\" style=\"--dl:.3s\" stroke-dasharray=\"5 8\"/><path d=\"M104 99 L116.3 101.5 L108.6 110.7 Z\" fill=\"var(--bg)\" stroke=\"var(--ink)\" stroke-width=\"2.4\" stroke-linejoin=\"round\" class=\"v b7 r\" style=\"--dl:.5s\"/></svg>"
+  },
+  {
+   "key": "high",
+   "sources": [],
+   "complaint": "I can't stop using.",
+   "feeling": "craving",
+   "setting": "a party",
+   "need": [
+    "EEA-SOC-03",
+    "EEA-THREAT-03",
+    "EEA-DIET-03"
+   ],
+   "kind": "a fake built on purpose",
+   "name": "Human",
+   "world": "With its people",
+   "chip": "With drugs",
+   "caption": "The brain gives a good feeling for a real result: food found, a danger over, your own people close. A drug hands over the feeling faster than anything real brings it, and the need stays where it was, so you go back for more.",
+   "quote": "“I can't stop using.”",
+   "readout": {
+    "need": "its people",
+    "state": [
+     "wanting",
+     "wanting",
+     "warm",
+     "warm",
+     "wanting",
+     "wanting",
+     [
+      "high",
+      "wanting"
+     ]
+    ],
+    "signal": [
+     "firing",
+     "firing",
+     "resolved",
+     "resolved",
+     "firing",
+     "firing",
+     "firing"
+    ],
+    "answer": [
+     "not yet",
+     "not yet",
+     "its people",
+     "not yet",
+     "not yet",
+     "not yet",
+     "a high"
+    ]
+   },
+   "steps": 7,
+   "beats": [
+    1.0,
+    0.9,
+    1.6,
+    0.8,
+    0.9,
+    0.9,
+    3.0
+   ],
+   "scene": {
+    "glow": "ink ink good - ink ink bad",
+    "flash": 7,
+    "parts": [
+     [
+      "people",
+      "0-3"
+     ],
+     [
+      "act",
+      "2-3"
+     ],
+     [
+      "answer",
+      "3"
+     ],
+     [
+      "drugs",
+      "4-7r",
+      "pop"
+     ],
+     [
+      "repeat",
+      "6-7r"
+     ],
+     [
+      "fake",
+      "7r"
+     ]
+    ]
+   },
+   "svg": "<svg viewBox=\"0 0 350 150\" role=\"img\" aria-label=\"Human\"><g class=\"v g0 b7 r fd fb7\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-bad)\" class=\"gc bad\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-bad)\" class=\"gp bad\"/></g><g class=\"v g0 b3\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-good)\" class=\"gc good\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-good)\" class=\"gp good\"/></g><g class=\"v g0 b1 b2 b5 b6\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-ink)\" class=\"gc ink\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-ink)\" class=\"gp ink\"/></g><g class=\"fl fb7\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-good)\" class=\"gc good\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-good)\" class=\"gp good\"/></g><use href=\"#human\" x=\"41\" y=\"38.2\" width=\"30\" height=\"73.6\"/><g class=\"v b0 b1 b2 b3\"><use href=\"#human\" x=\"256\" y=\"40.7\" width=\"28\" height=\"68.7\"/><use href=\"#human\" x=\"286\" y=\"40.7\" width=\"28\" height=\"68.7\"/><use href=\"#child\" x=\"317.2\" y=\"62.3\" width=\"19.5\" height=\"45.4\"/></g><path d=\"M104 52Q176 0 244 46\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b2 b3\" style=\"transition-duration:.28s,.6s\"/><path d=\"M250 51 L237.7 48.5 L245.4 39.3 Z\" fill=\"var(--ink)\" class=\"v b2 b3\" style=\"--dl:.5s\"/><path d=\"M248 100Q176 150 110 104\" fill=\"none\" stroke=\"var(--good)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b3\" style=\"--dl:.25s;transition-duration:.28s,.6s\"/><path d=\"M104 99 L116.3 101.5 L108.6 110.7 Z\" fill=\"var(--good)\" class=\"v b3\" style=\"--dl:.75s\"/><g class=\"v b4 b5 b6 b7 r pop\" style=\"transform-origin:298px 75px\"><path d=\"M265 26H277V48L284 58V122H258V58L265 48Z\" fill=\"var(--ink)\"/><rect x=\"262\" y=\"74\" width=\"18\" height=\"22\" rx=\"2\" fill=\"var(--bg)\" stroke=\"var(--ink)\" stroke-width=\"0\"/><g transform=\"rotate(-15 304 116)\"><rect x=\"295\" y=\"111.5\" width=\"18\" height=\"9\" rx=\"4.5\" fill=\"var(--ink)\" stroke=\"var(--ink)\" stroke-width=\"0\"/></g><g transform=\"rotate(25 322 112)\"><rect x=\"313\" y=\"107.5\" width=\"18\" height=\"9\" rx=\"4.5\" fill=\"var(--ink)\" stroke=\"var(--ink)\" stroke-width=\"0\"/></g><g transform=\"rotate(-5 338 118)\"><rect x=\"329\" y=\"113.5\" width=\"18\" height=\"9\" rx=\"4.5\" fill=\"var(--ink)\" stroke=\"var(--ink)\" stroke-width=\"0\"/></g><g transform=\"rotate(10 314 126)\"><rect x=\"305\" y=\"121.5\" width=\"18\" height=\"9\" rx=\"4.5\" fill=\"var(--ink)\" stroke=\"var(--ink)\" stroke-width=\"0\"/></g><g transform=\"rotate(-30 331 128)\"><rect x=\"322\" y=\"123.5\" width=\"18\" height=\"9\" rx=\"4.5\" fill=\"var(--ink)\" stroke=\"var(--ink)\" stroke-width=\"0\"/></g><g transform=\"rotate(40 319 100)\"><rect x=\"310\" y=\"95.5\" width=\"18\" height=\"9\" rx=\"4.5\" fill=\"var(--ink)\" stroke=\"var(--ink)\" stroke-width=\"0\"/></g></g><path d=\"M104 52Q176 0 244 46\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b6 b7 r\" style=\"--dl:0.00s;transition-duration:.28s,.6s\"/><path d=\"M250 51 L237.7 48.5 L245.4 39.3 Z\" fill=\"var(--ink)\" class=\"v b6 b7 r\" style=\"--dl:0.50s\"/><path d=\"M106 43Q178 -22 250 32\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"3.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b6 b7 r\" style=\"--dl:0.42s;transition-duration:.28s,.6s\"/><path d=\"M256 37 L245.9 35.3 L251.9 27.6 Z\" fill=\"var(--ink)\" class=\"v b6 b7 r\" style=\"--dl:0.92s\"/><path d=\"M102 62Q172 22 236 60\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"3.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b6 b7 r\" style=\"--dl:0.84s;transition-duration:.28s,.6s\"/><path d=\"M242 65 L232 62.6 L238.6 55.3 Z\" fill=\"var(--ink)\" class=\"v b6 b7 r\" style=\"--dl:1.34s\"/><path d=\"M248 100Q176 150 110 104\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"3.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"v b7 r\" style=\"--dl:.3s\" stroke-dasharray=\"5 8\"/><path d=\"M104 99 L116.3 101.5 L108.6 110.7 Z\" fill=\"var(--bg)\" stroke=\"var(--ink)\" stroke-width=\"2.4\" stroke-linejoin=\"round\" class=\"v b7 r\" style=\"--dl:.5s\"/></svg>"
+  },
+  {
+   "key": "bought",
+   "sources": [],
+   "complaint": "Nobody needs me for anything.",
+   "feeling": "missing someone",
+   "setting": "a city",
+   "need": [
+    "EEA-SOC-07",
+    "EEA-SOC-20"
+   ],
+   "kind": "a fake",
+   "name": "Human",
+   "world": "With a friend",
+   "chip": "With a shop",
+   "caption": "A friend is someone you help and who helps you back, with food when you are sick and with finding a mate. Now you can buy all of that from strangers, so friends have nothing they need to do for each other.",
+   "quote": "“Nobody needs me for anything.”",
+   "readout": {
+    "need": "a friend who needs it",
+    "state": [
+     "missing someone",
+     "missing someone",
+     "close",
+     "close",
+     "missing someone",
+     "missing someone",
+     "missing someone"
+    ],
+    "signal": [
+     "firing",
+     "firing",
+     "resolved",
+     "resolved",
+     "firing",
+     "firing",
+     "firing"
+    ],
+    "answer": [
+     "not yet",
+     "not yet",
+     "they help each other",
+     "not yet",
+     "not yet",
+     "not yet",
+     "a delivery"
+    ]
+   },
+   "steps": 7,
+   "beats": [
+    1.0,
+    0.9,
+    1.6,
+    0.8,
+    0.9,
+    0.9,
+    2.0
+   ],
+   "scene": {
+    "glow": "bad bad good - bad bad bad",
+    "parts": [
+     [
+      "single",
+      "0-3"
+     ],
+     [
+      "cart",
+      "4-7r",
+      "pop"
+     ],
+     [
+      "act",
+      "2-3"
+     ],
+     [
+      "answer",
+      "3"
+     ],
+     [
+      "act",
+      "6-7r"
+     ],
+     [
+      "thin",
+      "7r"
+     ]
+    ]
+   },
+   "svg": "<svg viewBox=\"0 0 350 150\" role=\"img\" aria-label=\"Human\"><g class=\"v g0 b1 b2 b5 b6 b7 r\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-bad)\" class=\"gc bad\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-bad)\" class=\"gp bad\"/></g><g class=\"v g0 b3\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-good)\" class=\"gc good\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-good)\" class=\"gp good\"/></g><use href=\"#human\" x=\"41\" y=\"38.2\" width=\"30\" height=\"73.6\"/><g class=\"v b0 b1 b2 b3\"><use href=\"#human\" x=\"281\" y=\"38.2\" width=\"30\" height=\"73.6\"/></g><g class=\"v b4 b5 b6 b7 r pop\" style=\"transform-origin:298px 75px\"><rect x=\"252\" y=\"20\" width=\"96\" height=\"84\" rx=\"5\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"3.4\"/><line x1=\"300\" y1=\"104\" x2=\"300\" y2=\"120\" stroke=\"var(--ink)\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"280\" y1=\"122\" x2=\"320\" y2=\"122\" stroke=\"var(--ink)\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M266 44H276L284 76H322L328 52H279\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"3.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"290\" cy=\"88\" r=\"4.6\" fill=\"var(--ink)\"/><circle cx=\"316\" cy=\"88\" r=\"4.6\" fill=\"var(--ink)\"/><rect x=\"290\" y=\"58\" width=\"9\" height=\"9\" rx=\"1.5\" fill=\"var(--ink)\" stroke=\"var(--ink)\" stroke-width=\"0\"/><rect x=\"303\" y=\"58\" width=\"9\" height=\"9\" rx=\"1.5\" fill=\"var(--ink)\" stroke=\"var(--ink)\" stroke-width=\"0\"/><rect x=\"296\" y=\"44\" width=\"9\" height=\"9\" rx=\"1.5\" fill=\"var(--ink)\" stroke=\"var(--ink)\" stroke-width=\"0\"/><rect x=\"310\" y=\"40\" width=\"9\" height=\"9\" rx=\"1.5\" fill=\"var(--ink)\" stroke=\"var(--ink)\" stroke-width=\"0\"/><rect x=\"300\" y=\"28\" width=\"9\" height=\"9\" rx=\"1.5\" fill=\"var(--ink)\" stroke=\"var(--ink)\" stroke-width=\"0\"/></g><path d=\"M104 52Q176 0 244 46\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b2 b3\" style=\"transition-duration:.28s,.6s\"/><path d=\"M250 51 L237.7 48.5 L245.4 39.3 Z\" fill=\"var(--ink)\" class=\"v b2 b3\" style=\"--dl:.5s\"/><path d=\"M248 100Q176 150 110 104\" fill=\"none\" stroke=\"var(--good)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b3\" style=\"--dl:.25s;transition-duration:.28s,.6s\"/><path d=\"M104 99 L116.3 101.5 L108.6 110.7 Z\" fill=\"var(--good)\" class=\"v b3\" style=\"--dl:.75s\"/><path d=\"M104 52Q176 0 244 46\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b6 b7 r\" style=\"transition-duration:.28s,.6s\"/><path d=\"M250 51 L237.7 48.5 L245.4 39.3 Z\" fill=\"var(--ink)\" class=\"v b6 b7 r\" style=\"--dl:.5s\"/><path d=\"M248 100Q176 150 110 104\" fill=\"none\" stroke=\"var(--good)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b7 r\" style=\"--dl:.25s;transition-duration:.28s,.6s\"/><path d=\"M104 99 L111.6 100.5 L106.8 106.2 Z\" fill=\"var(--good)\" class=\"v b7 r\" style=\"--dl:.75s\"/></svg>"
+  },
+  {
+   "key": "one-for-all",
+   "sources": [],
+   "complaint": "We only have each other.",
+   "feeling": "strain",
+   "setting": "a flat for two",
+   "need": [
+    "EEA-SOC-03",
+    "EEA-CARE-01"
+   ],
+   "kind": "wrong scale",
+   "name": "Human",
+   "world": "In a camp",
+   "chip": "With one partner",
+   "caption": "The brain attaches you to the people you need to survive and have children. In a camp that shared food and childcare, a partner was one of many people you could lean on. Now one partner is asked for the company and care a whole camp gave.",
+   "quote": "“We only have each other.”",
+   "readout": {
+    "need": "its people",
+    "state": [
+     "strained",
+     "strained",
+     "held",
+     "held",
+     "strained",
+     "strained",
+     "strained"
+    ],
+    "signal": [
+     "firing",
+     "firing",
+     "resolved",
+     "resolved",
+     "firing",
+     "firing",
+     "firing"
+    ],
+    "answer": [
+     "not yet",
+     "not yet",
+     "the whole camp",
+     "not yet",
+     "not yet",
+     "not yet",
+     "one partner"
+    ]
+   },
+   "steps": 7,
+   "beats": [
+    1.0,
+    0.9,
+    1.6,
+    0.8,
+    0.9,
+    0.9,
+    2.0
+   ],
+   "scene": {
+    "glow": "bad bad good - bad bad bad",
+    "parts": [
+     [
+      "camp",
+      "0-3"
+     ],
+     [
+      "single",
+      "4-7r"
+     ],
+     [
+      "act",
+      "2-3"
+     ],
+     [
+      "answer",
+      "3"
+     ],
+     [
+      "act",
+      "6-7r"
+     ],
+     [
+      "thin",
+      "7r"
+     ]
+    ]
+   },
+   "svg": "<svg viewBox=\"0 0 350 150\" role=\"img\" aria-label=\"Human\"><g class=\"v g0 b1 b2 b5 b6 b7 r\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-bad)\" class=\"gc bad\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-bad)\" class=\"gp bad\"/></g><g class=\"v g0 b3\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-good)\" class=\"gc good\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-good)\" class=\"gp good\"/></g><use href=\"#human\" x=\"41\" y=\"38.2\" width=\"30\" height=\"73.6\"/><g class=\"v b0 b1 b2 b3\"><use href=\"#mini\" x=\"255.2\" y=\"36\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"264.5\" y=\"36\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"273.7\" y=\"36\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"282.9\" y=\"36\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"292.2\" y=\"36\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"301.4\" y=\"36\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"310.7\" y=\"36\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"319.9\" y=\"36\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"329.1\" y=\"36\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"259.9\" y=\"56.3\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"269.1\" y=\"56.3\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"278.3\" y=\"56.3\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"287.6\" y=\"56.3\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"296.8\" y=\"56.3\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"306.1\" y=\"56.3\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"315.3\" y=\"56.3\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"324.5\" y=\"56.3\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"333.8\" y=\"56.3\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"255.2\" y=\"76.6\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"264.5\" y=\"76.6\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"273.7\" y=\"76.6\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"282.9\" y=\"76.6\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"292.2\" y=\"76.6\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"301.4\" y=\"76.6\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"310.7\" y=\"76.6\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"319.9\" y=\"76.6\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"329.1\" y=\"76.6\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"259.9\" y=\"96.9\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"269.1\" y=\"96.9\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"278.3\" y=\"96.9\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"287.6\" y=\"96.9\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"296.8\" y=\"96.9\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"306.1\" y=\"96.9\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"315.3\" y=\"96.9\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"324.5\" y=\"96.9\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"333.8\" y=\"96.9\" width=\"7\" height=\"17.2\"/></g><g class=\"v b4 b5 b6 b7 r\"><use href=\"#human\" x=\"281\" y=\"38.2\" width=\"30\" height=\"73.6\"/></g><path d=\"M104 52Q176 0 244 46\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b2 b3\" style=\"transition-duration:.28s,.6s\"/><path d=\"M250 51 L237.7 48.5 L245.4 39.3 Z\" fill=\"var(--ink)\" class=\"v b2 b3\" style=\"--dl:.5s\"/><path d=\"M248 100Q176 150 110 104\" fill=\"none\" stroke=\"var(--good)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b3\" style=\"--dl:.25s;transition-duration:.28s,.6s\"/><path d=\"M104 99 L116.3 101.5 L108.6 110.7 Z\" fill=\"var(--good)\" class=\"v b3\" style=\"--dl:.75s\"/><path d=\"M104 52Q176 0 244 46\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b6 b7 r\" style=\"transition-duration:.28s,.6s\"/><path d=\"M250 51 L237.7 48.5 L245.4 39.3 Z\" fill=\"var(--ink)\" class=\"v b6 b7 r\" style=\"--dl:.5s\"/><path d=\"M248 100Q176 150 110 104\" fill=\"none\" stroke=\"var(--good)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b7 r\" style=\"--dl:.25s;transition-duration:.28s,.6s\"/><path d=\"M104 99 L111.6 100.5 L106.8 106.2 Z\" fill=\"var(--good)\" class=\"v b7 r\" style=\"--dl:.75s\"/></svg>"
+  },
+  {
+   "key": "left",
+   "sources": [],
+   "complaint": "Please don't leave me.",
+   "feeling": "panic",
+   "setting": "a flat for two",
+   "need": [
+    "EEA-SOC-03",
+    "EEA-SOC-07"
+   ],
+   "kind": "no answer",
+   "name": "Human",
+   "world": "In a camp",
+   "chip": "With one partner",
+   "caption": "Every human fears being left, and some are born with a stronger fear. In a camp, when one person pulled away, the rest were still there. Now everything rides on one partner, and when that one turns away there is nobody else.",
+   "quote": "“Please don't leave me.”",
+   "readout": {
+    "need": "its people",
+    "state": [
+     "afraid",
+     "afraid",
+     "safe",
+     "safe",
+     "afraid",
+     "afraid",
+     "afraid"
+    ],
+    "signal": [
+     "firing",
+     "firing",
+     "resolved",
+     "resolved",
+     "firing",
+     "firing",
+     "firing"
+    ],
+    "answer": [
+     "not yet",
+     "not yet",
+     "the rest are there",
+     "none",
+     "none",
+     "none",
+     "nobody"
+    ]
+   },
+   "steps": 7,
+   "beats": [
+    1.0,
+    0.9,
+    1.6,
+    0.8,
+    0.9,
+    0.9,
+    2.0
+   ],
+   "scene": {
+    "glow": "bad bad good - bad bad bad",
+    "grow": "1 1 1 1 1 1 1.12 1.26 1.26",
+    "parts": [
+     [
+      "camp",
+      "0-3"
+     ],
+     [
+      "act",
+      "2-3"
+     ],
+     [
+      "answer",
+      "3"
+     ],
+     [
+      "single",
+      "4-5",
+      "pop"
+     ],
+     [
+      "single:away",
+      "6"
+     ],
+     [
+      "act",
+      "6-7r"
+     ],
+     [
+      "single:gone",
+      "7r"
+     ],
+     [
+      "none",
+      "7r"
+     ]
+    ]
+   },
+   "svg": "<svg viewBox=\"0 0 350 150\" role=\"img\" aria-label=\"Human\"><g class=\"m\" style=\"transform-origin:56px 75px;transition-duration:.6s;--t0:scale(1);--t1:scale(1);--t2:scale(1);--t3:scale(1);--t4:scale(1);--t5:scale(1);--t6:scale(1.12);--t7:scale(1.26);--tr:scale(1.26)\"><g class=\"v g0 b1 b2 b5 b6 b7 r\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-bad)\" class=\"gc bad\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-bad)\" class=\"gp bad\"/></g><g class=\"v g0 b3\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-good)\" class=\"gc good\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-good)\" class=\"gp good\"/></g></g><use href=\"#human\" x=\"41\" y=\"38.2\" width=\"30\" height=\"73.6\"/><g class=\"v b0 b1 b2 b3\"><use href=\"#mini\" x=\"255.2\" y=\"36\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"264.5\" y=\"36\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"273.7\" y=\"36\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"282.9\" y=\"36\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"292.2\" y=\"36\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"301.4\" y=\"36\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"310.7\" y=\"36\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"319.9\" y=\"36\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"329.1\" y=\"36\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"259.9\" y=\"56.3\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"269.1\" y=\"56.3\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"278.3\" y=\"56.3\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"287.6\" y=\"56.3\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"296.8\" y=\"56.3\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"306.1\" y=\"56.3\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"315.3\" y=\"56.3\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"324.5\" y=\"56.3\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"333.8\" y=\"56.3\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"255.2\" y=\"76.6\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"264.5\" y=\"76.6\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"273.7\" y=\"76.6\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"282.9\" y=\"76.6\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"292.2\" y=\"76.6\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"301.4\" y=\"76.6\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"310.7\" y=\"76.6\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"319.9\" y=\"76.6\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"329.1\" y=\"76.6\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"259.9\" y=\"96.9\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"269.1\" y=\"96.9\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"278.3\" y=\"96.9\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"287.6\" y=\"96.9\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"296.8\" y=\"96.9\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"306.1\" y=\"96.9\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"315.3\" y=\"96.9\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"324.5\" y=\"96.9\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"333.8\" y=\"96.9\" width=\"7\" height=\"17.2\"/></g><path d=\"M104 52Q176 0 244 46\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b2 b3\" style=\"transition-duration:.28s,.6s\"/><path d=\"M250 51 L237.7 48.5 L245.4 39.3 Z\" fill=\"var(--ink)\" class=\"v b2 b3\" style=\"--dl:.5s\"/><path d=\"M248 100Q176 150 110 104\" fill=\"none\" stroke=\"var(--good)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b3\" style=\"--dl:.25s;transition-duration:.28s,.6s\"/><path d=\"M104 99 L116.3 101.5 L108.6 110.7 Z\" fill=\"var(--good)\" class=\"v b3\" style=\"--dl:.75s\"/><g class=\"v b4 b5 pop\" style=\"transform-origin:298px 75px\"><use href=\"#human\" x=\"281\" y=\"38.2\" width=\"30\" height=\"73.6\"/></g><g class=\"v b6\"><use href=\"#side\" x=\"286\" y=\"40.7\" width=\"28\" height=\"68.7\"/></g><path d=\"M104 52Q176 0 244 46\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b6 b7 r\" style=\"transition-duration:.28s,.6s\"/><path d=\"M250 51 L237.7 48.5 L245.4 39.3 Z\" fill=\"var(--ink)\" class=\"v b6 b7 r\" style=\"--dl:.5s\"/><g class=\"v b7 r\"><use href=\"#side\" x=\"333.5\" y=\"104.1\" width=\"13\" height=\"31.9\"/></g><g class=\"v b7 r\"><path d=\"M248 100Q176 150 110 104\" fill=\"none\" stroke=\"var(--rule)\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"1 9\"/></g></svg>"
+  },
+  {
+   "key": "paid-hour",
+   "sources": [],
+   "complaint": "I pay someone to listen to me.",
+   "feeling": "carrying it alone",
+   "setting": "a therapist's room",
+   "need": [
+    "EEA-SOC-02",
+    "EEA-SOC-07"
+   ],
+   "kind": "a fake",
+   "name": "Human",
+   "world": "Among its people",
+   "chip": "With a therapist",
+   "caption": "For nearly all of human history the people you lived with knew your whole story, because they were in it. Now nobody around you knows it, so you rent an hour a week with a stranger who listens. It gives you one person, and nobody who needs you.",
+   "quote": "“I pay someone to listen to me.”",
+   "readout": {
+    "need": "people who know its story",
+    "state": [
+     "alone with it",
+     "alone with it",
+     "known",
+     "known",
+     "alone with it",
+     "alone with it",
+     "alone with it"
+    ],
+    "signal": [
+     "firing",
+     "firing",
+     "resolved",
+     "resolved",
+     "firing",
+     "firing",
+     "firing"
+    ],
+    "answer": [
+     "not yet",
+     "not yet",
+     "its people",
+     "not yet",
+     "not yet",
+     "not yet",
+     "a paid hour"
+    ]
+   },
+   "steps": 7,
+   "beats": [
+    1.0,
+    0.9,
+    1.6,
+    0.8,
+    0.9,
+    0.9,
+    2.0
+   ],
+   "scene": {
+    "glow": "bad bad good - bad bad bad",
+    "parts": [
+     [
+      "people",
+      "0-3"
+     ],
+     [
+      "single",
+      "4-7r",
+      "pop"
+     ],
+     [
+      "clock",
+      "4-7r",
+      "pop",
+      "334px 30px"
+     ],
+     [
+      "act",
+      "2-3"
+     ],
+     [
+      "answer",
+      "3"
+     ],
+     [
+      "act",
+      "6-7r"
+     ],
+     [
+      "thin",
+      "7r"
+     ]
+    ]
+   },
+   "svg": "<svg viewBox=\"0 0 350 150\" role=\"img\" aria-label=\"Human\"><g class=\"v g0 b1 b2 b5 b6 b7 r\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-bad)\" class=\"gc bad\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-bad)\" class=\"gp bad\"/></g><g class=\"v g0 b3\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-good)\" class=\"gc good\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-good)\" class=\"gp good\"/></g><use href=\"#human\" x=\"41\" y=\"38.2\" width=\"30\" height=\"73.6\"/><g class=\"v b0 b1 b2 b3\"><use href=\"#human\" x=\"256\" y=\"40.7\" width=\"28\" height=\"68.7\"/><use href=\"#human\" x=\"286\" y=\"40.7\" width=\"28\" height=\"68.7\"/><use href=\"#child\" x=\"317.2\" y=\"62.3\" width=\"19.5\" height=\"45.4\"/></g><g class=\"v b4 b5 b6 b7 r pop\" style=\"transform-origin:298px 75px\"><use href=\"#human\" x=\"281\" y=\"38.2\" width=\"30\" height=\"73.6\"/></g><g class=\"v b4 b5 b6 b7 r pop\" style=\"transform-origin:334px 30px\"><circle cx=\"334\" cy=\"30\" r=\"13\" fill=\"var(--bg)\" stroke=\"var(--ink)\" stroke-width=\"3\"/><line x1=\"334\" y1=\"30\" x2=\"334\" y2=\"21\" stroke=\"var(--ink)\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"334\" y1=\"30\" x2=\"341\" y2=\"33\" stroke=\"var(--ink)\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></g><path d=\"M104 52Q176 0 244 46\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b2 b3\" style=\"transition-duration:.28s,.6s\"/><path d=\"M250 51 L237.7 48.5 L245.4 39.3 Z\" fill=\"var(--ink)\" class=\"v b2 b3\" style=\"--dl:.5s\"/><path d=\"M248 100Q176 150 110 104\" fill=\"none\" stroke=\"var(--good)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b3\" style=\"--dl:.25s;transition-duration:.28s,.6s\"/><path d=\"M104 99 L116.3 101.5 L108.6 110.7 Z\" fill=\"var(--good)\" class=\"v b3\" style=\"--dl:.75s\"/><path d=\"M104 52Q176 0 244 46\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b6 b7 r\" style=\"transition-duration:.28s,.6s\"/><path d=\"M250 51 L237.7 48.5 L245.4 39.3 Z\" fill=\"var(--ink)\" class=\"v b6 b7 r\" style=\"--dl:.5s\"/><path d=\"M248 100Q176 150 110 104\" fill=\"none\" stroke=\"var(--good)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b7 r\" style=\"--dl:.25s;transition-duration:.28s,.6s\"/><path d=\"M104 99 L111.6 100.5 L106.8 106.2 Z\" fill=\"var(--good)\" class=\"v b7 r\" style=\"--dl:.75s\"/></svg>"
+  },
+  {
+   "key": "one-week",
+   "sources": [],
+   "complaint": "I live for that one week a year.",
+   "feeling": "belonging",
+   "setting": "a festival",
+   "need": [
+    "EEA-SOC-03",
+    "EEA-SOC-09",
+    "EEA-SOC-12"
+   ],
+   "kind": "a fake",
+   "name": "Human",
+   "world": "In a camp",
+   "chip": "Among strangers",
+   "caption": "A human is built to live among people who see what it does, and what it gives decides its place. Now it lives among strangers who owe it nothing. For one week a year a festival gives it a camp. Then it goes home and buys next year's ticket.",
+   "quote": "“I live for that one week a year.”",
+   "readout": {
+    "need": "its camp",
+    "state": [
+     "alone",
+     "alone",
+     "at home",
+     "at home",
+     "alone",
+     "at home",
+     "alone"
+    ],
+    "signal": [
+     "firing",
+     "firing",
+     "resolved",
+     "resolved",
+     "firing",
+     "resolved",
+     "firing"
+    ],
+    "answer": [
+     "not yet",
+     "not yet",
+     "its camp",
+     "none",
+     "none",
+     "a week of camp",
+     "next year's ticket"
+    ]
+   },
+   "steps": 7,
+   "beats": [
+    1.0,
+    0.9,
+    1.6,
+    0.8,
+    0.9,
+    0.9,
+    2.0
+   ],
+   "scene": {
+    "glow": "bad bad good - bad good bad",
+    "parts": [
+     [
+      "camp",
+      "0-3"
+     ],
+     [
+      "act",
+      "2-3"
+     ],
+     [
+      "answer",
+      "3"
+     ],
+     [
+      "passers",
+      "4-5",
+      "roll"
+     ],
+     [
+      "act",
+      "5"
+     ],
+     [
+      "none",
+      "5"
+     ],
+     [
+      "camp",
+      "6",
+      "pop"
+     ],
+     [
+      "ticket",
+      "6",
+      "pop",
+      "299px 137px"
+     ],
+     [
+      "act",
+      "6"
+     ],
+     [
+      "answer",
+      "6"
+     ],
+     [
+      "passers",
+      "7r",
+      "roll"
+     ],
+     [
+      "act",
+      "7r"
+     ],
+     [
+      "none",
+      "7r"
+     ]
+    ]
+   },
+   "svg": "<svg viewBox=\"0 0 350 150\" role=\"img\" aria-label=\"Human\"><g class=\"v g0 b1 b2 b5 b7 r\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-bad)\" class=\"gc bad\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-bad)\" class=\"gp bad\"/></g><g class=\"v g0 b3 b6\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-good)\" class=\"gc good\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-good)\" class=\"gp good\"/></g><use href=\"#human\" x=\"41\" y=\"38.2\" width=\"30\" height=\"73.6\"/><g class=\"v b0 b1 b2 b3\"><use href=\"#mini\" x=\"255.2\" y=\"36\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"264.5\" y=\"36\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"273.7\" y=\"36\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"282.9\" y=\"36\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"292.2\" y=\"36\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"301.4\" y=\"36\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"310.7\" y=\"36\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"319.9\" y=\"36\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"329.1\" y=\"36\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"259.9\" y=\"56.3\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"269.1\" y=\"56.3\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"278.3\" y=\"56.3\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"287.6\" y=\"56.3\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"296.8\" y=\"56.3\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"306.1\" y=\"56.3\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"315.3\" y=\"56.3\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"324.5\" y=\"56.3\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"333.8\" y=\"56.3\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"255.2\" y=\"76.6\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"264.5\" y=\"76.6\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"273.7\" y=\"76.6\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"282.9\" y=\"76.6\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"292.2\" y=\"76.6\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"301.4\" y=\"76.6\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"310.7\" y=\"76.6\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"319.9\" y=\"76.6\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"329.1\" y=\"76.6\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"259.9\" y=\"96.9\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"269.1\" y=\"96.9\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"278.3\" y=\"96.9\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"287.6\" y=\"96.9\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"296.8\" y=\"96.9\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"306.1\" y=\"96.9\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"315.3\" y=\"96.9\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"324.5\" y=\"96.9\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"333.8\" y=\"96.9\" width=\"7\" height=\"17.2\"/></g><path d=\"M104 52Q176 0 244 46\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b2 b3\" style=\"transition-duration:.28s,.6s\"/><path d=\"M250 51 L237.7 48.5 L245.4 39.3 Z\" fill=\"var(--ink)\" class=\"v b2 b3\" style=\"--dl:.5s\"/><path d=\"M248 100Q176 150 110 104\" fill=\"none\" stroke=\"var(--good)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b3\" style=\"--dl:.25s;transition-duration:.28s,.6s\"/><path d=\"M104 99 L116.3 101.5 L108.6 110.7 Z\" fill=\"var(--good)\" class=\"v b3\" style=\"--dl:.75s\"/><g class=\"v b4 b5 roll\"><svg x=\"246\" y=\"0\" width=\"120\" height=\"150\" viewBox=\"246 0 120 150\"><use href=\"#side\" x=\"247.5\" y=\"34.1\" width=\"13\" height=\"31.9\"/><use href=\"#side\" x=\"266.5\" y=\"34.1\" width=\"13\" height=\"31.9\"/><use href=\"#side\" x=\"285.5\" y=\"34.1\" width=\"13\" height=\"31.9\"/><use href=\"#side\" x=\"304.5\" y=\"34.1\" width=\"13\" height=\"31.9\"/><use href=\"#side\" x=\"323.5\" y=\"34.1\" width=\"13\" height=\"31.9\"/><use href=\"#side\" x=\"342.5\" y=\"34.1\" width=\"13\" height=\"31.9\"/><use href=\"#side\" x=\"361.5\" y=\"34.1\" width=\"13\" height=\"31.9\"/><use href=\"#side\" x=\"255.5\" y=\"86.1\" width=\"13\" height=\"31.9\" transform=\"translate(524 0) scale(-1 1)\"/><use href=\"#side\" x=\"274.5\" y=\"86.1\" width=\"13\" height=\"31.9\" transform=\"translate(562 0) scale(-1 1)\"/><use href=\"#side\" x=\"293.5\" y=\"86.1\" width=\"13\" height=\"31.9\" transform=\"translate(600 0) scale(-1 1)\"/><use href=\"#side\" x=\"312.5\" y=\"86.1\" width=\"13\" height=\"31.9\" transform=\"translate(638 0) scale(-1 1)\"/><use href=\"#side\" x=\"331.5\" y=\"86.1\" width=\"13\" height=\"31.9\" transform=\"translate(676 0) scale(-1 1)\"/><use href=\"#side\" x=\"350.5\" y=\"86.1\" width=\"13\" height=\"31.9\" transform=\"translate(714 0) scale(-1 1)\"/><use href=\"#side\" x=\"369.5\" y=\"86.1\" width=\"13\" height=\"31.9\" transform=\"translate(752 0) scale(-1 1)\"/></svg></g><path d=\"M104 52Q176 0 244 46\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b5\" style=\"transition-duration:.28s,.6s\"/><path d=\"M250 51 L237.7 48.5 L245.4 39.3 Z\" fill=\"var(--ink)\" class=\"v b5\" style=\"--dl:.5s\"/><g class=\"v b5\"><path d=\"M248 100Q176 150 110 104\" fill=\"none\" stroke=\"var(--rule)\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"1 9\"/></g><g class=\"v b6 pop\" style=\"transform-origin:298px 75px\"><use href=\"#mini\" x=\"255.2\" y=\"36\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"264.5\" y=\"36\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"273.7\" y=\"36\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"282.9\" y=\"36\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"292.2\" y=\"36\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"301.4\" y=\"36\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"310.7\" y=\"36\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"319.9\" y=\"36\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"329.1\" y=\"36\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"259.9\" y=\"56.3\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"269.1\" y=\"56.3\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"278.3\" y=\"56.3\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"287.6\" y=\"56.3\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"296.8\" y=\"56.3\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"306.1\" y=\"56.3\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"315.3\" y=\"56.3\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"324.5\" y=\"56.3\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"333.8\" y=\"56.3\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"255.2\" y=\"76.6\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"264.5\" y=\"76.6\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"273.7\" y=\"76.6\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"282.9\" y=\"76.6\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"292.2\" y=\"76.6\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"301.4\" y=\"76.6\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"310.7\" y=\"76.6\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"319.9\" y=\"76.6\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"329.1\" y=\"76.6\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"259.9\" y=\"96.9\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"269.1\" y=\"96.9\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"278.3\" y=\"96.9\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"287.6\" y=\"96.9\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"296.8\" y=\"96.9\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"306.1\" y=\"96.9\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"315.3\" y=\"96.9\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"324.5\" y=\"96.9\" width=\"7\" height=\"17.2\"/><use href=\"#mini\" x=\"333.8\" y=\"96.9\" width=\"7\" height=\"17.2\"/></g><g class=\"v b6 pop\" style=\"transform-origin:299px 137px\"><path d=\"M272 128H326V133A4 4 0 0 0 326 141V146H272V141A4 4 0 0 0 272 133Z\" fill=\"var(--ink)\"/><text x=\"299\" y=\"140\" text-anchor=\"middle\" font-family=\"var(--mono)\" font-size=\"8.5\" font-weight=\"700\" fill=\"var(--bg)\">TICKET</text></g><path d=\"M104 52Q176 0 244 46\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b6\" style=\"transition-duration:.28s,.6s\"/><path d=\"M250 51 L237.7 48.5 L245.4 39.3 Z\" fill=\"var(--ink)\" class=\"v b6\" style=\"--dl:.5s\"/><path d=\"M248 100Q176 150 110 104\" fill=\"none\" stroke=\"var(--good)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b6\" style=\"--dl:.25s;transition-duration:.28s,.6s\"/><path d=\"M104 99 L116.3 101.5 L108.6 110.7 Z\" fill=\"var(--good)\" class=\"v b6\" style=\"--dl:.75s\"/><g class=\"v b7 r roll\"><svg x=\"246\" y=\"0\" width=\"120\" height=\"150\" viewBox=\"246 0 120 150\"><use href=\"#side\" x=\"247.5\" y=\"34.1\" width=\"13\" height=\"31.9\"/><use href=\"#side\" x=\"266.5\" y=\"34.1\" width=\"13\" height=\"31.9\"/><use href=\"#side\" x=\"285.5\" y=\"34.1\" width=\"13\" height=\"31.9\"/><use href=\"#side\" x=\"304.5\" y=\"34.1\" width=\"13\" height=\"31.9\"/><use href=\"#side\" x=\"323.5\" y=\"34.1\" width=\"13\" height=\"31.9\"/><use href=\"#side\" x=\"342.5\" y=\"34.1\" width=\"13\" height=\"31.9\"/><use href=\"#side\" x=\"361.5\" y=\"34.1\" width=\"13\" height=\"31.9\"/><use href=\"#side\" x=\"255.5\" y=\"86.1\" width=\"13\" height=\"31.9\" transform=\"translate(524 0) scale(-1 1)\"/><use href=\"#side\" x=\"274.5\" y=\"86.1\" width=\"13\" height=\"31.9\" transform=\"translate(562 0) scale(-1 1)\"/><use href=\"#side\" x=\"293.5\" y=\"86.1\" width=\"13\" height=\"31.9\" transform=\"translate(600 0) scale(-1 1)\"/><use href=\"#side\" x=\"312.5\" y=\"86.1\" width=\"13\" height=\"31.9\" transform=\"translate(638 0) scale(-1 1)\"/><use href=\"#side\" x=\"331.5\" y=\"86.1\" width=\"13\" height=\"31.9\" transform=\"translate(676 0) scale(-1 1)\"/><use href=\"#side\" x=\"350.5\" y=\"86.1\" width=\"13\" height=\"31.9\" transform=\"translate(714 0) scale(-1 1)\"/><use href=\"#side\" x=\"369.5\" y=\"86.1\" width=\"13\" height=\"31.9\" transform=\"translate(752 0) scale(-1 1)\"/></svg></g><path d=\"M104 52Q176 0 244 46\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b7 r\" style=\"transition-duration:.28s,.6s\"/><path d=\"M250 51 L237.7 48.5 L245.4 39.3 Z\" fill=\"var(--ink)\" class=\"v b7 r\" style=\"--dl:.5s\"/><g class=\"v b7 r\"><path d=\"M248 100Q176 150 110 104\" fill=\"none\" stroke=\"var(--rule)\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"1 9\"/></g></svg>"
+  },
+  {
+   "key": "on-top",
+   "sources": [],
+   "complaint": "Nobody can stop him.",
+   "feeling": "anger",
+   "setting": "the news",
+   "need": [
+    "EEA-SOC-10",
+    "EEA-SOC-15"
+   ],
+   "kind": "wrong scale",
+   "name": "Human",
+   "world": "In a camp",
+   "chip": "With the news",
+   "caption": "Wanting to be on top is in every human. In a camp, a man who put himself above the others got laughed down. Now one man stands on every screen, and nobody who knows him can laugh him down.",
+   "quote": "“Nobody can stop him.”",
+   "readout": {
+    "need": "no one above it",
+    "state": [
+     "angry",
+     "angry",
+     "settled",
+     "settled",
+     "angry",
+     "angry",
+     "angry"
+    ],
+    "signal": [
+     "firing",
+     "firing",
+     "resolved",
+     "resolved",
+     "firing",
+     "firing",
+     "firing"
+    ],
+    "answer": [
+     "not yet",
+     "not yet",
+     "laughed down",
+     "none",
+     "none",
+     "none",
+     "out of reach"
+    ]
+   },
+   "steps": 7,
+   "beats": [
+    1.0,
+    0.9,
+    1.6,
+    0.8,
+    0.9,
+    0.9,
+    2.0
+   ],
+   "scene": {
+    "glow": "bad bad good - bad bad bad",
+    "parts": [
+     [
+      "rank",
+      "0-2"
+     ],
+     [
+      "act",
+      "2"
+     ],
+     [
+      "cut",
+      "2"
+     ],
+     [
+      "level",
+      "3"
+     ],
+     [
+      "answer",
+      "3"
+     ],
+     [
+      "tvtop",
+      "4-7r",
+      "pop"
+     ],
+     [
+      "act:short",
+      "6-7r"
+     ],
+     [
+      "none",
+      "7r"
+     ]
+    ]
+   },
+   "svg": "<svg viewBox=\"0 0 350 150\" role=\"img\" aria-label=\"Human\"><g class=\"v g0 b1 b2 b5 b6 b7 r\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-bad)\" class=\"gc bad\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-bad)\" class=\"gp bad\"/></g><g class=\"v g0 b3\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-good)\" class=\"gc good\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-good)\" class=\"gp good\"/></g><use href=\"#human\" x=\"41\" y=\"38.2\" width=\"30\" height=\"73.6\"/><g class=\"v b0 b1 b2\"><use href=\"#human\" x=\"253.5\" y=\"85.1\" width=\"17\" height=\"41.7\"/><use href=\"#human\" x=\"277.5\" y=\"85.1\" width=\"17\" height=\"41.7\"/><use href=\"#human\" x=\"301.5\" y=\"85.1\" width=\"17\" height=\"41.7\"/><use href=\"#human\" x=\"325.5\" y=\"85.1\" width=\"17\" height=\"41.7\"/><use href=\"#human\" x=\"288.5\" y=\"12.7\" width=\"19\" height=\"46.6\"/><rect x=\"284\" y=\"60\" width=\"28\" height=\"7\" rx=\"0\" fill=\"var(--ink)\" stroke=\"var(--ink)\" stroke-width=\"0\"/></g><path d=\"M104 52Q176 0 244 46\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b2\" style=\"transition-duration:.28s,.6s\"/><path d=\"M250 51 L237.7 48.5 L245.4 39.3 Z\" fill=\"var(--ink)\" class=\"v b2\" style=\"--dl:.5s\"/><g class=\"v b2\"><line x1=\"268\" y1=\"80\" x2=\"282\" y2=\"58\" stroke=\"var(--ink)\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><path d=\"M286 52 L285.3 62 L277.2 56.8 Z\" fill=\"var(--ink)\"/></g><g class=\"v b2\"><line x1=\"328\" y1=\"80\" x2=\"306\" y2=\"58\" stroke=\"var(--ink)\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><path d=\"M310 52 L318.8 56.8 L310.7 62 Z\" fill=\"var(--ink)\"/></g><g class=\"v b3\"><use href=\"#human\" x=\"249.5\" y=\"75.1\" width=\"17\" height=\"41.7\"/><use href=\"#human\" x=\"269.5\" y=\"75.1\" width=\"17\" height=\"41.7\"/><use href=\"#human\" x=\"289.5\" y=\"75.1\" width=\"17\" height=\"41.7\"/><use href=\"#human\" x=\"309.5\" y=\"75.1\" width=\"17\" height=\"41.7\"/><use href=\"#human\" x=\"329.5\" y=\"75.1\" width=\"17\" height=\"41.7\"/></g><path d=\"M248 100Q176 150 110 104\" fill=\"none\" stroke=\"var(--good)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b3\" style=\"--dl:.25s;transition-duration:.28s,.6s\"/><path d=\"M104 99 L116.3 101.5 L108.6 110.7 Z\" fill=\"var(--good)\" class=\"v b3\" style=\"--dl:.75s\"/><g class=\"v b4 b5 b6 b7 r pop\" style=\"transform-origin:298px 75px\"><svg x=\"250\" y=\"0\" width=\"116\" height=\"150\" viewBox=\"250 0 116 150\"><rect x=\"257\" y=\"14\" width=\"88\" height=\"74\" rx=\"6\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"3.4\"/><use href=\"#human\" x=\"294.5\" y=\"13.1\" width=\"13\" height=\"31.9\"/><rect x=\"291\" y=\"40\" width=\"20\" height=\"4\" rx=\"0\" fill=\"var(--ink)\" stroke=\"var(--ink)\" stroke-width=\"0\"/><rect x=\"297.5\" y=\"44\" width=\"7\" height=\"28\" rx=\"0\" fill=\"var(--ink)\" stroke=\"var(--ink)\" stroke-width=\"0\"/><use href=\"#humano\" x=\"272.5\" y=\"67\" width=\"9\" height=\"22.1\"/><use href=\"#humano\" x=\"288.5\" y=\"67\" width=\"9\" height=\"22.1\"/><use href=\"#humano\" x=\"304.5\" y=\"67\" width=\"9\" height=\"22.1\"/><use href=\"#humano\" x=\"320.5\" y=\"67\" width=\"9\" height=\"22.1\"/><use href=\"#mini\" x=\"253\" y=\"100.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"261.6\" y=\"100.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"270.2\" y=\"100.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"278.8\" y=\"100.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"287.4\" y=\"100.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"296\" y=\"100.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"304.6\" y=\"100.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"313.2\" y=\"100.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"321.8\" y=\"100.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"330.4\" y=\"100.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"339\" y=\"100.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"257.3\" y=\"117.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"265.9\" y=\"117.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"274.5\" y=\"117.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"283.1\" y=\"117.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"291.7\" y=\"117.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"300.3\" y=\"117.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"308.9\" y=\"117.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"317.5\" y=\"117.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"326.1\" y=\"117.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"334.7\" y=\"117.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"343.3\" y=\"117.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"253\" y=\"134.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"261.6\" y=\"134.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"270.2\" y=\"134.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"278.8\" y=\"134.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"287.4\" y=\"134.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"296\" y=\"134.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"304.6\" y=\"134.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"313.2\" y=\"134.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"321.8\" y=\"134.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"330.4\" y=\"134.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"339\" y=\"134.6\" width=\"6\" height=\"14.7\"/></svg></g><path d=\"M104 52Q146 18 186 36\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b6 b7 r\" style=\"transition-duration:.28s,.6s\"/><path d=\"M192.4 39.4 L179.9 39.5 L185.5 28.9 Z\" fill=\"var(--ink)\" class=\"v b6 b7 r\" style=\"--dl:.5s\"/><g class=\"v b7 r\"><path d=\"M248 100Q176 150 110 104\" fill=\"none\" stroke=\"var(--rule)\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"1 9\"/></g></svg>"
+  },
+  {
+   "key": "climb",
+   "sources": [],
+   "complaint": "One more mission.",
+   "feeling": "drive",
+   "setting": "a game",
+   "need": [
+    "EEA-SOC-12",
+    "EEA-SOC-13"
+   ],
+   "kind": "a fake built on purpose",
+   "name": "Human",
+   "world": "Among men it knows",
+   "chip": "In a game",
+   "caption": "For nearly all of human history the men at the top had more children. Standing took years, and the group stopped anyone who used force. A game puts you on top in an afternoon, and nothing changes among the men you know.",
+   "quote": "“One more mission.”",
+   "readout": {
+    "need": "a place among men",
+    "state": [
+     "driven",
+     "driven",
+     "respected",
+     "respected",
+     "driven",
+     "driven",
+     [
+      "on top",
+      "driven"
+     ]
+    ],
+    "signal": [
+     "firing",
+     "firing",
+     "resolved",
+     "resolved",
+     "firing",
+     "firing",
+     "firing"
+    ],
+    "answer": [
+     "not yet",
+     "not yet",
+     "years of standing",
+     "not yet",
+     "not yet",
+     "not yet",
+     "a game"
+    ]
+   },
+   "steps": 7,
+   "beats": [
+    1.0,
+    0.9,
+    1.6,
+    0.8,
+    0.9,
+    0.9,
+    3.0
+   ],
+   "scene": {
+    "glow": "ink ink good - ink ink bad",
+    "flash": 7,
+    "parts": [
+     [
+      "peers",
+      "0-3"
+     ],
+     [
+      "act",
+      "2-3"
+     ],
+     [
+      "answer",
+      "3"
+     ],
+     [
+      "game",
+      "4-7r",
+      "pop"
+     ],
+     [
+      "repeat",
+      "6-7r"
+     ],
+     [
+      "fake",
+      "7r"
+     ]
+    ]
+   },
+   "svg": "<svg viewBox=\"0 0 350 150\" role=\"img\" aria-label=\"Human\"><g class=\"v g0 b7 r fd fb7\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-bad)\" class=\"gc bad\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-bad)\" class=\"gp bad\"/></g><g class=\"v g0 b3\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-good)\" class=\"gc good\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-good)\" class=\"gp good\"/></g><g class=\"v g0 b1 b2 b5 b6\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-ink)\" class=\"gc ink\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-ink)\" class=\"gp ink\"/></g><g class=\"fl fb7\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-good)\" class=\"gc good\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-good)\" class=\"gp good\"/></g><use href=\"#human\" x=\"41\" y=\"38.2\" width=\"30\" height=\"73.6\"/><g class=\"v b0 b1 b2 b3\"><use href=\"#human\" x=\"254\" y=\"55.4\" width=\"16\" height=\"39.2\"/><use href=\"#human\" x=\"272\" y=\"55.4\" width=\"16\" height=\"39.2\"/><use href=\"#human\" x=\"290\" y=\"55.4\" width=\"16\" height=\"39.2\"/><use href=\"#human\" x=\"308\" y=\"55.4\" width=\"16\" height=\"39.2\"/><use href=\"#human\" x=\"326\" y=\"55.4\" width=\"16\" height=\"39.2\"/></g><path d=\"M104 52Q176 0 244 46\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b2 b3\" style=\"transition-duration:.28s,.6s\"/><path d=\"M250 51 L237.7 48.5 L245.4 39.3 Z\" fill=\"var(--ink)\" class=\"v b2 b3\" style=\"--dl:.5s\"/><path d=\"M248 100Q176 150 110 104\" fill=\"none\" stroke=\"var(--good)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b3\" style=\"--dl:.25s;transition-duration:.28s,.6s\"/><path d=\"M104 99 L116.3 101.5 L108.6 110.7 Z\" fill=\"var(--good)\" class=\"v b3\" style=\"--dl:.75s\"/><g class=\"v b4 b5 b6 b7 r pop\" style=\"transform-origin:298px 75px\"><rect x=\"257\" y=\"18\" width=\"88\" height=\"74\" rx=\"6\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"3.4\"/><use href=\"#human\" x=\"294.5\" y=\"17.1\" width=\"13\" height=\"31.9\"/><rect x=\"291\" y=\"44\" width=\"20\" height=\"4\" rx=\"0\" fill=\"var(--ink)\" stroke=\"var(--ink)\" stroke-width=\"0\"/><rect x=\"297.5\" y=\"48\" width=\"7\" height=\"28\" rx=\"0\" fill=\"var(--ink)\" stroke=\"var(--ink)\" stroke-width=\"0\"/><use href=\"#humano\" x=\"272.5\" y=\"71\" width=\"9\" height=\"22.1\"/><use href=\"#humano\" x=\"288.5\" y=\"71\" width=\"9\" height=\"22.1\"/><use href=\"#humano\" x=\"304.5\" y=\"71\" width=\"9\" height=\"22.1\"/><use href=\"#humano\" x=\"320.5\" y=\"71\" width=\"9\" height=\"22.1\"/><path d=\"M276 112Q276 104 286 104H316Q326 104 326 112L330 128Q331 134 324 133L316 124H286L278 133Q271 134 272 128Z\" fill=\"var(--ink)\"/><line x1=\"284\" y1=\"114\" x2=\"292\" y2=\"114\" stroke=\"var(--bg)\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"288\" y1=\"110\" x2=\"288\" y2=\"118\" stroke=\"var(--bg)\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"311\" cy=\"112\" r=\"2.2\" fill=\"var(--bg)\"/><circle cx=\"317\" cy=\"116\" r=\"2.2\" fill=\"var(--bg)\"/></g><path d=\"M104 52Q176 0 244 46\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b6 b7 r\" style=\"--dl:0.00s;transition-duration:.28s,.6s\"/><path d=\"M250 51 L237.7 48.5 L245.4 39.3 Z\" fill=\"var(--ink)\" class=\"v b6 b7 r\" style=\"--dl:0.50s\"/><path d=\"M106 43Q178 -22 250 32\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"3.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b6 b7 r\" style=\"--dl:0.42s;transition-duration:.28s,.6s\"/><path d=\"M256 37 L245.9 35.3 L251.9 27.6 Z\" fill=\"var(--ink)\" class=\"v b6 b7 r\" style=\"--dl:0.92s\"/><path d=\"M102 62Q172 22 236 60\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"3.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b6 b7 r\" style=\"--dl:0.84s;transition-duration:.28s,.6s\"/><path d=\"M242 65 L232 62.6 L238.6 55.3 Z\" fill=\"var(--ink)\" class=\"v b6 b7 r\" style=\"--dl:1.34s\"/><path d=\"M248 100Q176 150 110 104\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"3.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"v b7 r\" style=\"--dl:.3s\" stroke-dasharray=\"5 8\"/><path d=\"M104 99 L116.3 101.5 L108.6 110.7 Z\" fill=\"var(--bg)\" stroke=\"var(--ink)\" stroke-width=\"2.4\" stroke-linejoin=\"round\" class=\"v b7 r\" style=\"--dl:.5s\"/></svg>"
+  },
+  {
+   "key": "heir",
+   "sources": [],
+   "complaint": "They never even had to apply.",
+   "feeling": "anger",
+   "setting": "a country",
+   "need": [
+    "EEA-SOC-04",
+    "EEA-SOC-14",
+    "EEA-SOC-10"
+   ],
+   "kind": "wrong scale",
+   "name": "Human",
+   "world": "In a camp",
+   "chip": "In a country",
+   "caption": "Humans help their own kin first. In a camp that help stayed small, and the others cut down anyone who got above them. Now a family hands its children seats and fortunes over the heads of strangers, and the strangers cannot cut it down.",
+   "quote": "“They never even had to apply.”",
+   "readout": {
+    "need": "a fair chance",
+    "state": [
+     "angry",
+     "angry",
+     "settled",
+     "settled",
+     "angry",
+     "angry",
+     "angry"
+    ],
+    "signal": [
+     "firing",
+     "firing",
+     "resolved",
+     "resolved",
+     "firing",
+     "firing",
+     "firing"
+    ],
+    "answer": [
+     "not yet",
+     "not yet",
+     "cut down to size",
+     "none",
+     "none",
+     "none",
+     "a seat already taken"
+    ]
+   },
+   "steps": 7,
+   "beats": [
+    1.0,
+    0.9,
+    1.6,
+    0.8,
+    0.9,
+    0.9,
+    2.0
+   ],
+   "scene": {
+    "glow": "bad bad good - bad bad bad",
+    "parts": [
+     [
+      "heir",
+      "0-2"
+     ],
+     [
+      "act",
+      "2"
+     ],
+     [
+      "cut",
+      "2"
+     ],
+     [
+      "level",
+      "3"
+     ],
+     [
+      "answer",
+      "3"
+     ],
+     [
+      "heir:high",
+      "4-7r",
+      "pop"
+     ],
+     [
+      "act:short",
+      "6-7r"
+     ],
+     [
+      "none",
+      "7r"
+     ]
+    ]
+   },
+   "svg": "<svg viewBox=\"0 0 350 150\" role=\"img\" aria-label=\"Human\"><g class=\"v g0 b1 b2 b5 b6 b7 r\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-bad)\" class=\"gc bad\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-bad)\" class=\"gp bad\"/></g><g class=\"v g0 b3\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-good)\" class=\"gc good\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-good)\" class=\"gp good\"/></g><use href=\"#human\" x=\"41\" y=\"38.2\" width=\"30\" height=\"73.6\"/><g class=\"v b0 b1 b2\"><use href=\"#human\" x=\"253.5\" y=\"85.1\" width=\"17\" height=\"41.7\"/><use href=\"#human\" x=\"277.5\" y=\"85.1\" width=\"17\" height=\"41.7\"/><use href=\"#human\" x=\"301.5\" y=\"85.1\" width=\"17\" height=\"41.7\"/><use href=\"#human\" x=\"325.5\" y=\"85.1\" width=\"17\" height=\"41.7\"/><use href=\"#human\" x=\"282.5\" y=\"12.7\" width=\"19\" height=\"46.6\"/><use href=\"#child\" x=\"302\" y=\"30\" width=\"12\" height=\"27.9\"/><rect x=\"280\" y=\"60\" width=\"38\" height=\"7\" rx=\"0\" fill=\"var(--ink)\" stroke=\"var(--ink)\" stroke-width=\"0\"/></g><path d=\"M104 52Q176 0 244 46\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b2\" style=\"transition-duration:.28s,.6s\"/><path d=\"M250 51 L237.7 48.5 L245.4 39.3 Z\" fill=\"var(--ink)\" class=\"v b2\" style=\"--dl:.5s\"/><g class=\"v b2\"><line x1=\"268\" y1=\"80\" x2=\"282\" y2=\"58\" stroke=\"var(--ink)\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><path d=\"M286 52 L285.3 62 L277.2 56.8 Z\" fill=\"var(--ink)\"/></g><g class=\"v b2\"><line x1=\"328\" y1=\"80\" x2=\"306\" y2=\"58\" stroke=\"var(--ink)\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><path d=\"M310 52 L318.8 56.8 L310.7 62 Z\" fill=\"var(--ink)\"/></g><g class=\"v b3\"><use href=\"#human\" x=\"249.5\" y=\"75.1\" width=\"17\" height=\"41.7\"/><use href=\"#human\" x=\"269.5\" y=\"75.1\" width=\"17\" height=\"41.7\"/><use href=\"#human\" x=\"289.5\" y=\"75.1\" width=\"17\" height=\"41.7\"/><use href=\"#human\" x=\"309.5\" y=\"75.1\" width=\"17\" height=\"41.7\"/><use href=\"#human\" x=\"329.5\" y=\"75.1\" width=\"17\" height=\"41.7\"/></g><path d=\"M248 100Q176 150 110 104\" fill=\"none\" stroke=\"var(--good)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b3\" style=\"--dl:.25s;transition-duration:.28s,.6s\"/><path d=\"M104 99 L116.3 101.5 L108.6 110.7 Z\" fill=\"var(--good)\" class=\"v b3\" style=\"--dl:.75s\"/><g class=\"v b4 b5 b6 b7 r pop\" style=\"transform-origin:298px 75px\"><use href=\"#human\" x=\"286.5\" y=\"3.6\" width=\"15\" height=\"36.8\"/><use href=\"#child\" x=\"304.5\" y=\"17.2\" width=\"11\" height=\"25.6\"/><rect x=\"282\" y=\"42\" width=\"36\" height=\"6\" rx=\"0\" fill=\"var(--ink)\" stroke=\"var(--ink)\" stroke-width=\"0\"/><rect x=\"294\" y=\"48\" width=\"12\" height=\"50\" rx=\"0\" fill=\"var(--ink)\" stroke=\"var(--ink)\" stroke-width=\"0\"/><use href=\"#side\" x=\"252\" y=\"107.3\" width=\"12\" height=\"29.4\"/><use href=\"#side\" x=\"266\" y=\"107.3\" width=\"12\" height=\"29.4\"/><use href=\"#side\" x=\"280\" y=\"107.3\" width=\"12\" height=\"29.4\"/><use href=\"#side\" x=\"312\" y=\"107.3\" width=\"12\" height=\"29.4\" transform=\"translate(636 0) scale(-1 1)\"/><use href=\"#side\" x=\"326\" y=\"107.3\" width=\"12\" height=\"29.4\" transform=\"translate(664 0) scale(-1 1)\"/><use href=\"#side\" x=\"340\" y=\"107.3\" width=\"12\" height=\"29.4\" transform=\"translate(692 0) scale(-1 1)\"/></g><path d=\"M104 52Q146 18 186 36\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b6 b7 r\" style=\"transition-duration:.28s,.6s\"/><path d=\"M192.4 39.4 L179.9 39.5 L185.5 28.9 Z\" fill=\"var(--ink)\" class=\"v b6 b7 r\" style=\"--dl:.5s\"/><g class=\"v b7 r\"><path d=\"M248 100Q176 150 110 104\" fill=\"none\" stroke=\"var(--rule)\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"1 9\"/></g></svg>"
+  },
+  {
+   "key": "name",
+   "sources": [],
+   "complaint": "I want to give something back.",
+   "feeling": "wanting standing",
+   "setting": "a city",
+   "need": [
+    "EEA-SOC-09",
+    "EEA-SOC-12",
+    "EEA-SOC-14"
+   ],
+   "kind": "a fake",
+   "name": "Human",
+   "world": "In a camp",
+   "chip": "In a city",
+   "caption": "In a camp, giving was how you earned your place, and everyone could see what share of your food you gave away. Now a small share of a fortune, given loudly, buys a name on a wall from strangers who never see how small the share was.",
+   "quote": "“I want to give something back.”",
+   "readout": {
+    "need": "standing",
+    "state": [
+     "wanting",
+     "wanting",
+     "respected",
+     "respected",
+     "wanting",
+     "wanting",
+     [
+      "admired",
+      "wanting"
+     ]
+    ],
+    "signal": [
+     "firing",
+     "firing",
+     "resolved",
+     "resolved",
+     "firing",
+     "firing",
+     "firing"
+    ],
+    "answer": [
+     "not yet",
+     "not yet",
+     "people who saw the share",
+     "not yet",
+     "not yet",
+     "not yet",
+     "a name on a wall"
+    ]
+   },
+   "steps": 7,
+   "beats": [
+    1.0,
+    0.9,
+    1.6,
+    0.8,
+    0.9,
+    0.9,
+    3.0
+   ],
+   "scene": {
+    "glow": "ink ink good - ink ink bad",
+    "flash": 7,
+    "parts": [
+     [
+      "thirty",
+      "0-3"
+     ],
+     [
+      "act",
+      "2-3"
+     ],
+     [
+      "answer",
+      "3"
+     ],
+     [
+      "plaque",
+      "4-7r",
+      "pop"
+     ],
+     [
+      "act",
+      "6-7r"
+     ],
+     [
+      "fake",
+      "7r"
+     ]
+    ]
+   },
+   "svg": "<svg viewBox=\"0 0 350 150\" role=\"img\" aria-label=\"Human\"><g class=\"v g0 b7 r fd fb7\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-bad)\" class=\"gc bad\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-bad)\" class=\"gp bad\"/></g><g class=\"v g0 b3\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-good)\" class=\"gc good\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-good)\" class=\"gp good\"/></g><g class=\"v g0 b1 b2 b5 b6\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-ink)\" class=\"gc ink\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-ink)\" class=\"gp ink\"/></g><g class=\"fl fb7\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-good)\" class=\"gc good\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-good)\" class=\"gp good\"/></g><use href=\"#human\" x=\"41\" y=\"38.2\" width=\"30\" height=\"73.6\"/><g class=\"v b0 b1 b2 b3\"><use href=\"#mini\" x=\"254.7\" y=\"48.6\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"263.1\" y=\"48.6\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"271.6\" y=\"48.6\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"280\" y=\"48.6\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"288.5\" y=\"48.6\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"296.9\" y=\"48.6\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"305.4\" y=\"48.6\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"313.8\" y=\"48.6\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"322.3\" y=\"48.6\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"330.7\" y=\"48.6\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"258.9\" y=\"67.2\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"267.3\" y=\"67.2\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"275.8\" y=\"67.2\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"284.2\" y=\"67.2\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"292.7\" y=\"67.2\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"301.1\" y=\"67.2\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"309.6\" y=\"67.2\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"318\" y=\"67.2\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"326.5\" y=\"67.2\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"334.9\" y=\"67.2\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"254.7\" y=\"85.7\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"263.1\" y=\"85.7\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"271.6\" y=\"85.7\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"280\" y=\"85.7\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"288.5\" y=\"85.7\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"296.9\" y=\"85.7\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"305.4\" y=\"85.7\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"313.8\" y=\"85.7\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"322.3\" y=\"85.7\" width=\"6.4\" height=\"15.7\"/><use href=\"#mini\" x=\"330.7\" y=\"85.7\" width=\"6.4\" height=\"15.7\"/></g><path d=\"M104 52Q176 0 244 46\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b2 b3\" style=\"transition-duration:.28s,.6s\"/><path d=\"M250 51 L237.7 48.5 L245.4 39.3 Z\" fill=\"var(--ink)\" class=\"v b2 b3\" style=\"--dl:.5s\"/><path d=\"M248 100Q176 150 110 104\" fill=\"none\" stroke=\"var(--good)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b3\" style=\"--dl:.25s;transition-duration:.28s,.6s\"/><path d=\"M104 99 L116.3 101.5 L108.6 110.7 Z\" fill=\"var(--good)\" class=\"v b3\" style=\"--dl:.75s\"/><g class=\"v b4 b5 b6 b7 r pop\" style=\"transform-origin:298px 75px\"><path d=\"M260 46L299 22L338 46Z\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><rect x=\"262\" y=\"48\" width=\"74\" height=\"14\" rx=\"0\" fill=\"var(--ink)\" stroke=\"var(--ink)\" stroke-width=\"0\"/><text x=\"299\" y=\"58.5\" text-anchor=\"middle\" font-family=\"var(--mono)\" font-size=\"9\" font-weight=\"700\" fill=\"var(--bg)\">SMITH WING</text><rect x=\"266\" y=\"64\" width=\"7\" height=\"46\" rx=\"0\" fill=\"var(--ink)\" stroke=\"var(--ink)\" stroke-width=\"0\"/><rect x=\"286\" y=\"64\" width=\"7\" height=\"46\" rx=\"0\" fill=\"var(--ink)\" stroke=\"var(--ink)\" stroke-width=\"0\"/><rect x=\"306\" y=\"64\" width=\"7\" height=\"46\" rx=\"0\" fill=\"var(--ink)\" stroke=\"var(--ink)\" stroke-width=\"0\"/><rect x=\"326\" y=\"64\" width=\"7\" height=\"46\" rx=\"0\" fill=\"var(--ink)\" stroke=\"var(--ink)\" stroke-width=\"0\"/><rect x=\"258\" y=\"112\" width=\"82\" height=\"8\" rx=\"0\" fill=\"var(--ink)\" stroke=\"var(--ink)\" stroke-width=\"0\"/></g><path d=\"M104 52Q176 0 244 46\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b6 b7 r\" style=\"transition-duration:.28s,.6s\"/><path d=\"M250 51 L237.7 48.5 L245.4 39.3 Z\" fill=\"var(--ink)\" class=\"v b6 b7 r\" style=\"--dl:.5s\"/><path d=\"M248 100Q176 150 110 104\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"3.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"v b7 r\" style=\"--dl:.3s\" stroke-dasharray=\"5 8\"/><path d=\"M104 99 L116.3 101.5 L108.6 110.7 Z\" fill=\"var(--bg)\" stroke=\"var(--ink)\" stroke-width=\"2.4\" stroke-linejoin=\"round\" class=\"v b7 r\" style=\"--dl:.5s\"/></svg>"
+  },
+  {
+   "key": "sides",
+   "sources": [],
+   "complaint": "I don't trust people like them.",
+   "feeling": "wariness",
+   "setting": "a city",
+   "need": [
+    "EEA-SOC-19",
+    "EEA-SOC-16",
+    "EEA-SOC-08"
+   ],
+   "kind": "wrong scale",
+   "name": "Human",
+   "world": "Among its people",
+   "chip": "Among strangers",
+   "caption": "A human keeps track of who is on its side, because its side fed it, defended it and found it a mate. The brain reads sides from any sign it gets: speech, clothes, who stands with whom. For nearly all of history the other side looked like you. Among strangers the brain goes by what it can see.",
+   "quote": "“I don't trust people like them.”",
+   "readout": {
+    "need": "its own side",
+    "state": [
+     "wary",
+     "wary",
+     "safe",
+     "safe",
+     "wary",
+     "wary",
+     "wary"
+    ],
+    "signal": [
+     "firing",
+     "firing",
+     "resolved",
+     "resolved",
+     "firing",
+     "firing",
+     "firing"
+    ],
+    "answer": [
+     "not yet",
+     "not yet",
+     "people it knows",
+     "not yet",
+     "not yet",
+     "not yet",
+     "a skin colour"
+    ]
+   },
+   "steps": 7,
+   "beats": [
+    1.0,
+    0.9,
+    1.6,
+    0.8,
+    0.9,
+    0.9,
+    2.0
+   ],
+   "scene": {
+    "glow": "bad bad good - bad bad bad",
+    "parts": [
+     [
+      "people",
+      "0-3"
+     ],
+     [
+      "act",
+      "2-3"
+     ],
+     [
+      "answer",
+      "3"
+     ],
+     [
+      "tones",
+      "4-7r",
+      "pop"
+     ],
+     [
+      "act",
+      "6-7r"
+     ],
+     [
+      "thin",
+      "7r"
+     ]
+    ]
+   },
+   "svg": "<svg viewBox=\"0 0 350 150\" role=\"img\" aria-label=\"Human\"><g class=\"v g0 b1 b2 b5 b6 b7 r\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-bad)\" class=\"gc bad\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-bad)\" class=\"gp bad\"/></g><g class=\"v g0 b3\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-good)\" class=\"gc good\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-good)\" class=\"gp good\"/></g><use href=\"#human\" x=\"41\" y=\"38.2\" width=\"30\" height=\"73.6\"/><g class=\"v b0 b1 b2 b3\"><use href=\"#human\" x=\"256\" y=\"40.7\" width=\"28\" height=\"68.7\"/><use href=\"#human\" x=\"286\" y=\"40.7\" width=\"28\" height=\"68.7\"/><use href=\"#child\" x=\"317.2\" y=\"62.3\" width=\"19.5\" height=\"45.4\"/></g><path d=\"M104 52Q176 0 244 46\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b2 b3\" style=\"transition-duration:.28s,.6s\"/><path d=\"M250 51 L237.7 48.5 L245.4 39.3 Z\" fill=\"var(--ink)\" class=\"v b2 b3\" style=\"--dl:.5s\"/><path d=\"M248 100Q176 150 110 104\" fill=\"none\" stroke=\"var(--good)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b3\" style=\"--dl:.25s;transition-duration:.28s,.6s\"/><path d=\"M104 99 L116.3 101.5 L108.6 110.7 Z\" fill=\"var(--good)\" class=\"v b3\" style=\"--dl:.75s\"/><g class=\"v b4 b5 b6 b7 r pop\" style=\"transform-origin:298px 75px\"><svg x=\"250\" y=\"0\" width=\"116\" height=\"150\" viewBox=\"250 0 116 150\"><use href=\"#mini\" x=\"256\" y=\"20.2\" width=\"8\" height=\"19.6\"/><use href=\"#mini\" x=\"267\" y=\"20.2\" width=\"8\" height=\"19.6\"/><use href=\"#mini\" x=\"278\" y=\"20.2\" width=\"8\" height=\"19.6\"/><use href=\"#mini\" x=\"289\" y=\"20.2\" width=\"8\" height=\"19.6\"/><use href=\"#mini\" x=\"300\" y=\"20.2\" width=\"8\" height=\"19.6\"/><use href=\"#mini\" x=\"311\" y=\"20.2\" width=\"8\" height=\"19.6\"/><use href=\"#mini\" x=\"322\" y=\"20.2\" width=\"8\" height=\"19.6\"/><use href=\"#mini\" x=\"333\" y=\"20.2\" width=\"8\" height=\"19.6\"/><use href=\"#mini\" x=\"261.5\" y=\"38.2\" width=\"8\" height=\"19.6\"/><use href=\"#mini\" x=\"272.5\" y=\"38.2\" width=\"8\" height=\"19.6\"/><use href=\"#mini\" x=\"283.5\" y=\"38.2\" width=\"8\" height=\"19.6\"/><use href=\"#mini\" x=\"294.5\" y=\"38.2\" width=\"8\" height=\"19.6\"/><use href=\"#mini\" x=\"305.5\" y=\"38.2\" width=\"8\" height=\"19.6\"/><use href=\"#mini\" x=\"316.5\" y=\"38.2\" width=\"8\" height=\"19.6\"/><use href=\"#mini\" x=\"327.5\" y=\"38.2\" width=\"8\" height=\"19.6\"/><use href=\"#mini\" x=\"338.5\" y=\"38.2\" width=\"8\" height=\"19.6\"/><use href=\"#mini\" x=\"256\" y=\"82.2\" width=\"8\" height=\"19.6\" style=\"color:var(--gold-dim)\"/><use href=\"#mini\" x=\"267\" y=\"82.2\" width=\"8\" height=\"19.6\" style=\"color:var(--gold-dim)\"/><use href=\"#mini\" x=\"278\" y=\"82.2\" width=\"8\" height=\"19.6\" style=\"color:var(--gold-dim)\"/><use href=\"#mini\" x=\"289\" y=\"82.2\" width=\"8\" height=\"19.6\" style=\"color:var(--gold-dim)\"/><use href=\"#mini\" x=\"300\" y=\"82.2\" width=\"8\" height=\"19.6\" style=\"color:var(--gold-dim)\"/><use href=\"#mini\" x=\"311\" y=\"82.2\" width=\"8\" height=\"19.6\" style=\"color:var(--gold-dim)\"/><use href=\"#mini\" x=\"322\" y=\"82.2\" width=\"8\" height=\"19.6\" style=\"color:var(--gold-dim)\"/><use href=\"#mini\" x=\"333\" y=\"82.2\" width=\"8\" height=\"19.6\" style=\"color:var(--gold-dim)\"/><use href=\"#mini\" x=\"261.5\" y=\"100.2\" width=\"8\" height=\"19.6\" style=\"color:var(--gold-dim)\"/><use href=\"#mini\" x=\"272.5\" y=\"100.2\" width=\"8\" height=\"19.6\" style=\"color:var(--gold-dim)\"/><use href=\"#mini\" x=\"283.5\" y=\"100.2\" width=\"8\" height=\"19.6\" style=\"color:var(--gold-dim)\"/><use href=\"#mini\" x=\"294.5\" y=\"100.2\" width=\"8\" height=\"19.6\" style=\"color:var(--gold-dim)\"/><use href=\"#mini\" x=\"305.5\" y=\"100.2\" width=\"8\" height=\"19.6\" style=\"color:var(--gold-dim)\"/><use href=\"#mini\" x=\"316.5\" y=\"100.2\" width=\"8\" height=\"19.6\" style=\"color:var(--gold-dim)\"/><use href=\"#mini\" x=\"327.5\" y=\"100.2\" width=\"8\" height=\"19.6\" style=\"color:var(--gold-dim)\"/><use href=\"#mini\" x=\"338.5\" y=\"100.2\" width=\"8\" height=\"19.6\" style=\"color:var(--gold-dim)\"/><use href=\"#mini\" x=\"256\" y=\"118.2\" width=\"8\" height=\"19.6\" style=\"color:var(--gold-dim)\"/><use href=\"#mini\" x=\"267\" y=\"118.2\" width=\"8\" height=\"19.6\" style=\"color:var(--gold-dim)\"/><use href=\"#mini\" x=\"278\" y=\"118.2\" width=\"8\" height=\"19.6\" style=\"color:var(--gold-dim)\"/><use href=\"#mini\" x=\"289\" y=\"118.2\" width=\"8\" height=\"19.6\" style=\"color:var(--gold-dim)\"/><use href=\"#mini\" x=\"300\" y=\"118.2\" width=\"8\" height=\"19.6\" style=\"color:var(--gold-dim)\"/><use href=\"#mini\" x=\"311\" y=\"118.2\" width=\"8\" height=\"19.6\" style=\"color:var(--gold-dim)\"/><use href=\"#mini\" x=\"322\" y=\"118.2\" width=\"8\" height=\"19.6\" style=\"color:var(--gold-dim)\"/><use href=\"#mini\" x=\"333\" y=\"118.2\" width=\"8\" height=\"19.6\" style=\"color:var(--gold-dim)\"/></svg></g><path d=\"M104 52Q176 0 244 46\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b6 b7 r\" style=\"transition-duration:.28s,.6s\"/><path d=\"M250 51 L237.7 48.5 L245.4 39.3 Z\" fill=\"var(--ink)\" class=\"v b6 b7 r\" style=\"--dl:.5s\"/><path d=\"M248 100Q176 150 110 104\" fill=\"none\" stroke=\"var(--good)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b7 r\" style=\"--dl:.25s;transition-duration:.28s,.6s\"/><path d=\"M104 99 L111.6 100.5 L106.8 106.2 Z\" fill=\"var(--good)\" class=\"v b7 r\" style=\"--dl:.75s\"/></svg>"
+  },
+  {
+   "key": "stage",
+   "sources": [],
+   "complaint": "She's singing to me.",
+   "feeling": "desire",
+   "setting": "a concert",
+   "need": [
+    "EEA-MATE-08",
+    "EEA-MATE-02",
+    "EEA-SOC-15"
+   ],
+   "kind": "a fake built on purpose",
+   "name": "Human",
+   "world": "With a woman it can meet",
+   "chip": "At a concert",
+   "caption": "For nearly all of human history, a young woman who showed a man she wanted him was in front of him, and he could meet her. On a stage she shows it to thousands at once, and every one of them feels it. None of them will meet her.",
+   "quote": "“She's singing to me.”",
+   "readout": {
+    "need": "a woman who wants it",
+    "state": [
+     "desire",
+     "desire",
+     "wanted",
+     "wanted",
+     "desire",
+     "desire",
+     [
+      "wanted",
+      "desire"
+     ]
+    ],
+    "signal": [
+     "firing",
+     "firing",
+     "resolved",
+     "resolved",
+     "firing",
+     "firing",
+     "firing"
+    ],
+    "answer": [
+     "not yet",
+     "not yet",
+     "she picks it",
+     "not yet",
+     "not yet",
+     "not yet",
+     "a concert ticket"
+    ]
+   },
+   "steps": 7,
+   "beats": [
+    1.0,
+    0.9,
+    1.6,
+    0.8,
+    0.9,
+    0.9,
+    3.0
+   ],
+   "scene": {
+    "glow": "ink ink good - ink ink bad",
+    "flash": 7,
+    "parts": [
+     [
+      "single",
+      "0-3"
+     ],
+     [
+      "in",
+      "1"
+     ],
+     [
+      "act",
+      "2-3"
+     ],
+     [
+      "answer",
+      "3"
+     ],
+     [
+      "stage",
+      "4-7r",
+      "pop"
+     ],
+     [
+      "in",
+      "5"
+     ],
+     [
+      "repeat",
+      "6-7r"
+     ],
+     [
+      "fake",
+      "7r"
+     ]
+    ]
+   },
+   "svg": "<svg viewBox=\"0 0 350 150\" role=\"img\" aria-label=\"Human\"><g class=\"v g0 b7 r fd fb7\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-bad)\" class=\"gc bad\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-bad)\" class=\"gp bad\"/></g><g class=\"v g0 b3\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-good)\" class=\"gc good\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-good)\" class=\"gp good\"/></g><g class=\"v g0 b1 b2 b5 b6\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-ink)\" class=\"gc ink\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-ink)\" class=\"gp ink\"/></g><g class=\"fl fb7\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-good)\" class=\"gc good\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-good)\" class=\"gp good\"/></g><use href=\"#human\" x=\"41\" y=\"38.2\" width=\"30\" height=\"73.6\"/><g class=\"v b0 b1 b2 b3\"><use href=\"#human\" x=\"281\" y=\"38.2\" width=\"30\" height=\"73.6\"/></g><path d=\"M248 100Q176 150 110 104\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b1\" style=\"transition-duration:.28s,.6s\"/><path d=\"M104 99 L116.3 101.5 L108.6 110.7 Z\" fill=\"var(--ink)\" class=\"v b1\" style=\"--dl:.5s\"/><path d=\"M104 52Q176 0 244 46\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b2 b3\" style=\"transition-duration:.28s,.6s\"/><path d=\"M250 51 L237.7 48.5 L245.4 39.3 Z\" fill=\"var(--ink)\" class=\"v b2 b3\" style=\"--dl:.5s\"/><path d=\"M248 100Q176 150 110 104\" fill=\"none\" stroke=\"var(--good)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b3\" style=\"--dl:.25s;transition-duration:.28s,.6s\"/><path d=\"M104 99 L116.3 101.5 L108.6 110.7 Z\" fill=\"var(--good)\" class=\"v b3\" style=\"--dl:.75s\"/><g class=\"v b4 b5 b6 b7 r pop\" style=\"transform-origin:298px 75px\"><svg x=\"250\" y=\"0\" width=\"116\" height=\"150\" viewBox=\"250 0 116 150\"><line x1=\"262\" y1=\"8\" x2=\"296\" y2=\"56\" stroke=\"var(--dim)\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"340\" y1=\"8\" x2=\"306\" y2=\"56\" stroke=\"var(--dim)\" stroke-width=\"2\" stroke-linecap=\"round\"/><use href=\"#human\" x=\"293.5\" y=\"23.6\" width=\"15\" height=\"36.8\"/><rect x=\"266\" y=\"64\" width=\"70\" height=\"6\" rx=\"0\" fill=\"var(--ink)\" stroke=\"var(--ink)\" stroke-width=\"0\"/><use href=\"#mini\" x=\"255\" y=\"78.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"263.6\" y=\"78.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"272.2\" y=\"78.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"280.8\" y=\"78.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"289.4\" y=\"78.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"298\" y=\"78.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"306.6\" y=\"78.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"315.2\" y=\"78.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"323.8\" y=\"78.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"332.4\" y=\"78.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"341\" y=\"78.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"259.3\" y=\"95.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"267.9\" y=\"95.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"276.5\" y=\"95.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"285.1\" y=\"95.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"293.7\" y=\"95.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"302.3\" y=\"95.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"310.9\" y=\"95.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"319.5\" y=\"95.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"328.1\" y=\"95.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"336.7\" y=\"95.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"345.3\" y=\"95.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"255\" y=\"112.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"263.6\" y=\"112.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"272.2\" y=\"112.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"280.8\" y=\"112.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"289.4\" y=\"112.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"298\" y=\"112.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"306.6\" y=\"112.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"315.2\" y=\"112.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"323.8\" y=\"112.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"332.4\" y=\"112.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"341\" y=\"112.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"259.3\" y=\"129.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"267.9\" y=\"129.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"276.5\" y=\"129.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"285.1\" y=\"129.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"293.7\" y=\"129.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"302.3\" y=\"129.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"310.9\" y=\"129.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"319.5\" y=\"129.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"328.1\" y=\"129.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"336.7\" y=\"129.6\" width=\"6\" height=\"14.7\"/><use href=\"#mini\" x=\"345.3\" y=\"129.6\" width=\"6\" height=\"14.7\"/></svg></g><path d=\"M248 100Q176 150 110 104\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b5\" style=\"transition-duration:.28s,.6s\"/><path d=\"M104 99 L116.3 101.5 L108.6 110.7 Z\" fill=\"var(--ink)\" class=\"v b5\" style=\"--dl:.5s\"/><path d=\"M104 52Q176 0 244 46\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b6 b7 r\" style=\"--dl:0.00s;transition-duration:.28s,.6s\"/><path d=\"M250 51 L237.7 48.5 L245.4 39.3 Z\" fill=\"var(--ink)\" class=\"v b6 b7 r\" style=\"--dl:0.50s\"/><path d=\"M106 43Q178 -22 250 32\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"3.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b6 b7 r\" style=\"--dl:0.42s;transition-duration:.28s,.6s\"/><path d=\"M256 37 L245.9 35.3 L251.9 27.6 Z\" fill=\"var(--ink)\" class=\"v b6 b7 r\" style=\"--dl:0.92s\"/><path d=\"M102 62Q172 22 236 60\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"3.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b6 b7 r\" style=\"--dl:0.84s;transition-duration:.28s,.6s\"/><path d=\"M242 65 L232 62.6 L238.6 55.3 Z\" fill=\"var(--ink)\" class=\"v b6 b7 r\" style=\"--dl:1.34s\"/><path d=\"M248 100Q176 150 110 104\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"3.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"v b7 r\" style=\"--dl:.3s\" stroke-dasharray=\"5 8\"/><path d=\"M104 99 L116.3 101.5 L108.6 110.7 Z\" fill=\"var(--bg)\" stroke=\"var(--ink)\" stroke-width=\"2.4\" stroke-linejoin=\"round\" class=\"v b7 r\" style=\"--dl:.5s\"/></svg>"
+  },
+  {
+   "key": "climber",
+   "sources": [],
+   "complaint": "I can't come down.",
+   "feeling": "drive",
+   "setting": "a city",
+   "need": [
+    "EEA-SOC-11",
+    "EEA-SOC-10"
+   ],
+   "kind": "no answer",
+   "name": "Human",
+   "world": "Among its people",
+   "chip": "Among strangers",
+   "caption": "Every human goes after a higher place, and some are born with a stronger pull. In a camp the people around you brought you back down when it ran too high. Among strangers nothing brings it down, and it runs until something gives out.",
+   "quote": "“I can't come down.”",
+   "readout": {
+    "need": "to be brought back down",
+    "state": [
+     "driven",
+     "racing",
+     "steady",
+     "steady",
+     "driven",
+     "racing",
+     "burning out"
+    ],
+    "signal": [
+     "firing",
+     "firing",
+     "resolved",
+     "resolved",
+     "firing",
+     "firing",
+     "firing"
+    ],
+    "answer": [
+     "not yet",
+     "not yet",
+     "its people",
+     "none",
+     "none",
+     "none",
+     "none"
+    ]
+   },
+   "steps": 7,
+   "beats": [
+    1.0,
+    0.9,
+    1.6,
+    0.8,
+    0.9,
+    0.9,
+    2.0
+   ],
+   "scene": {
+    "glow": "ink ink good - ink ink bad",
+    "grow": "1 1 1.12 1 1 1.08 1.2 1.34 1.34",
+    "parts": [
+     [
+      "people",
+      "0-3"
+     ],
+     [
+      "repeat",
+      "1-2"
+     ],
+     [
+      "answer",
+      "3"
+     ],
+     [
+      "passers",
+      "4-7r",
+      "roll"
+     ],
+     [
+      "repeat",
+      "5-7r"
+     ],
+     [
+      "none",
+      "7r"
+     ]
+    ]
+   },
+   "svg": "<svg viewBox=\"0 0 350 150\" role=\"img\" aria-label=\"Human\"><g class=\"m\" style=\"transform-origin:56px 75px;transition-duration:.6s;--t0:scale(1);--t1:scale(1);--t2:scale(1.12);--t3:scale(1);--t4:scale(1);--t5:scale(1.08);--t6:scale(1.2);--t7:scale(1.34);--tr:scale(1.34)\"><g class=\"v g0 b7 r\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-bad)\" class=\"gc bad\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-bad)\" class=\"gp bad\"/></g><g class=\"v g0 b3\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-good)\" class=\"gc good\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-good)\" class=\"gp good\"/></g><g class=\"v g0 b1 b2 b5 b6\"><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gl-ink)\" class=\"gc ink\"/><circle cx=\"56\" cy=\"75\" r=\"50\" fill=\"url(#gr-ink)\" class=\"gp ink\"/></g></g><use href=\"#human\" x=\"41\" y=\"38.2\" width=\"30\" height=\"73.6\"/><g class=\"v b0 b1 b2 b3\"><use href=\"#human\" x=\"256\" y=\"40.7\" width=\"28\" height=\"68.7\"/><use href=\"#human\" x=\"286\" y=\"40.7\" width=\"28\" height=\"68.7\"/><use href=\"#child\" x=\"317.2\" y=\"62.3\" width=\"19.5\" height=\"45.4\"/></g><path d=\"M104 52Q176 0 244 46\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b1 b2\" style=\"--dl:0.00s;transition-duration:.28s,.6s\"/><path d=\"M250 51 L237.7 48.5 L245.4 39.3 Z\" fill=\"var(--ink)\" class=\"v b1 b2\" style=\"--dl:0.50s\"/><path d=\"M106 43Q178 -22 250 32\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"3.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b1 b2\" style=\"--dl:0.42s;transition-duration:.28s,.6s\"/><path d=\"M256 37 L245.9 35.3 L251.9 27.6 Z\" fill=\"var(--ink)\" class=\"v b1 b2\" style=\"--dl:0.92s\"/><path d=\"M102 62Q172 22 236 60\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"3.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b1 b2\" style=\"--dl:0.84s;transition-duration:.28s,.6s\"/><path d=\"M242 65 L232 62.6 L238.6 55.3 Z\" fill=\"var(--ink)\" class=\"v b1 b2\" style=\"--dl:1.34s\"/><path d=\"M248 100Q176 150 110 104\" fill=\"none\" stroke=\"var(--good)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b3\" style=\"--dl:.25s;transition-duration:.28s,.6s\"/><path d=\"M104 99 L116.3 101.5 L108.6 110.7 Z\" fill=\"var(--good)\" class=\"v b3\" style=\"--dl:.75s\"/><g class=\"v b4 b5 b6 b7 r roll\"><svg x=\"246\" y=\"0\" width=\"120\" height=\"150\" viewBox=\"246 0 120 150\"><use href=\"#side\" x=\"247.5\" y=\"34.1\" width=\"13\" height=\"31.9\"/><use href=\"#side\" x=\"266.5\" y=\"34.1\" width=\"13\" height=\"31.9\"/><use href=\"#side\" x=\"285.5\" y=\"34.1\" width=\"13\" height=\"31.9\"/><use href=\"#side\" x=\"304.5\" y=\"34.1\" width=\"13\" height=\"31.9\"/><use href=\"#side\" x=\"323.5\" y=\"34.1\" width=\"13\" height=\"31.9\"/><use href=\"#side\" x=\"342.5\" y=\"34.1\" width=\"13\" height=\"31.9\"/><use href=\"#side\" x=\"361.5\" y=\"34.1\" width=\"13\" height=\"31.9\"/><use href=\"#side\" x=\"255.5\" y=\"86.1\" width=\"13\" height=\"31.9\" transform=\"translate(524 0) scale(-1 1)\"/><use href=\"#side\" x=\"274.5\" y=\"86.1\" width=\"13\" height=\"31.9\" transform=\"translate(562 0) scale(-1 1)\"/><use href=\"#side\" x=\"293.5\" y=\"86.1\" width=\"13\" height=\"31.9\" transform=\"translate(600 0) scale(-1 1)\"/><use href=\"#side\" x=\"312.5\" y=\"86.1\" width=\"13\" height=\"31.9\" transform=\"translate(638 0) scale(-1 1)\"/><use href=\"#side\" x=\"331.5\" y=\"86.1\" width=\"13\" height=\"31.9\" transform=\"translate(676 0) scale(-1 1)\"/><use href=\"#side\" x=\"350.5\" y=\"86.1\" width=\"13\" height=\"31.9\" transform=\"translate(714 0) scale(-1 1)\"/><use href=\"#side\" x=\"369.5\" y=\"86.1\" width=\"13\" height=\"31.9\" transform=\"translate(752 0) scale(-1 1)\"/></svg></g><path d=\"M104 52Q176 0 244 46\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b5 b6 b7 r\" style=\"--dl:0.00s;transition-duration:.28s,.6s\"/><path d=\"M250 51 L237.7 48.5 L245.4 39.3 Z\" fill=\"var(--ink)\" class=\"v b5 b6 b7 r\" style=\"--dl:0.50s\"/><path d=\"M106 43Q178 -22 250 32\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"3.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b5 b6 b7 r\" style=\"--dl:0.42s;transition-duration:.28s,.6s\"/><path d=\"M256 37 L245.9 35.3 L251.9 27.6 Z\" fill=\"var(--ink)\" class=\"v b5 b6 b7 r\" style=\"--dl:0.92s\"/><path d=\"M102 62Q172 22 236 60\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"3.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" pathLength=\"1\" class=\"v d b5 b6 b7 r\" style=\"--dl:0.84s;transition-duration:.28s,.6s\"/><path d=\"M242 65 L232 62.6 L238.6 55.3 Z\" fill=\"var(--ink)\" class=\"v b5 b6 b7 r\" style=\"--dl:1.34s\"/><g class=\"v b7 r\"><path d=\"M248 100Q176 150 110 104\" fill=\"none\" stroke=\"var(--rule)\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"1 9\"/></g></svg>"
   }
  ]
 }
