@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Builder staging (wyfsb/*/build.py write here); never served (OB 6406, 3 Dec 2026)
+/mock/
